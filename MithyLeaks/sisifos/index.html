@@ -1,0 +1,1622 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080706" />
+
+  <title>MithyLeaks — SİSİFOS / Bir Daha</title>
+  <meta name="description" content="Kayanın düştüğünü gören çoktur. Kayanın ardından Sisifos’un da indiğini kim görmüştür?" />
+  <link rel="canonical" href="https://koraytasan.com/MithyLeaks/sisifos/" />
+  <meta property="og:url" content="https://koraytasan.com/MithyLeaks/sisifos/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="MithyLeaks · DOSYA 002 · SİSİFOS — Bir Daha" />
+  <meta property="og:description" content="Kayanın düştüğünü gören çoktur. Kayanın ardından Sisifos’un da indiğini kim görmüştür?" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#080706;
+  --bg-2:#0d0b09;
+  --paper:#15110d;
+  --ink:#eee7db;
+  --muted:#9f9687;
+  --gold:#c6a36a;
+  --gold-soft:#8f7046;
+  --blood:#6e1717;
+  --line:rgba(198,163,106,.18);
+  --line-strong:rgba(198,163,106,.38);
+  --shadow:0 30px 80px rgba(0,0,0,.5);
+  --serif:"Cormorant Garamond", Georgia, serif;
+  --display:"Cinzel", "Times New Roman", serif;
+  --sans:"Inter", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:
+  radial-gradient(circle at 50% -10%, rgba(102,78,44,.18), transparent 36rem),
+  radial-gradient(circle at 15% 35%, rgba(76,15,15,.10), transparent 32rem),
+  linear-gradient(180deg,#090806 0%,#070605 60%,#0b0907 100%);
+  color:var(--ink);font-family:var(--serif);min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:
+  linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(255,255,255,.012) 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(to bottom,black,transparent 70%)}
+a{color:inherit}.grain{position:fixed;inset:0;z-index:100;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E")}
+.reading-progress{position:fixed;left:0;top:0;right:0;height:2px;z-index:120;background:rgba(255,255,255,.02)}.reading-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blood),var(--gold));box-shadow:0 0 18px rgba(198,163,106,.45)}
+.site-header{height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 42px;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:80;background:rgba(8,7,6,.83);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.brand{text-decoration:none;display:inline-flex;align-items:center;gap:13px;font-family:var(--display);font-size:16px;letter-spacing:.16em;width:max-content}.brand>span:last-child>span{color:var(--gold)}.brand-mark{width:31px;height:31px;border:1px solid var(--line-strong);display:grid;place-items:center;border-radius:50%;font-size:15px;color:var(--gold);box-shadow:inset 0 0 18px rgba(198,163,106,.08)}
+.language-tabs{display:flex;align-items:center;border:1px solid var(--line);border-radius:100px;padding:4px;background:rgba(255,255,255,.02)}.language-tabs button{border:0;background:transparent;color:var(--muted);font:600 11px var(--sans);letter-spacing:.16em;padding:8px 13px;border-radius:100px;cursor:pointer;transition:.25s}.language-tabs button:hover{color:var(--ink)}.language-tabs button.active{background:rgba(198,163,106,.12);color:var(--gold);box-shadow:inset 0 0 0 1px rgba(198,163,106,.16)}
+.archive-button{justify-self:end;background:transparent;border:0;color:var(--muted);font:500 10px var(--sans);letter-spacing:.19em;cursor:pointer;padding:12px 0}.archive-button span{color:var(--gold);font-size:14px;margin-left:8px}.archive-button:hover{color:var(--ink)}
+.language-panel[hidden]{display:none}.language-panel{animation:fade .45s ease both}@keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+.dossier-hero{min-height:72vh;max-width:1280px;margin:0 auto;padding:110px 70px 90px;display:grid;grid-template-columns:minmax(300px,.8fr) minmax(460px,1.2fr);gap:5vw;align-items:center;position:relative}.dossier-hero::after{content:"";position:absolute;left:50%;bottom:0;width:1px;height:90px;background:linear-gradient(var(--line-strong),transparent)}
+.hero-sigil{width:min(36vw,420px);aspect-ratio:1;display:grid;place-items:center;margin:auto;color:var(--gold);position:relative;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}.hero-sigil::before{content:"";position:absolute;inset:12%;border:1px solid rgba(198,163,106,.08);border-radius:50%;box-shadow:0 0 120px rgba(198,163,106,.06)}.hero-sigil svg{width:100%;height:100%;opacity:.9}
+.hero-copy{max-width:680px}.eyebrow{font:600 10px var(--sans);letter-spacing:.28em;color:var(--gold);margin-bottom:22px}.hero-copy h1{font:500 clamp(72px,9vw,142px)/.82 var(--display);letter-spacing:-.045em;margin:0;color:#f0eadf;text-shadow:0 6px 30px rgba(0,0,0,.45)}.subtitle{font:italic 500 clamp(27px,3vw,46px)/1.1 var(--serif);margin:18px 0 34px;color:var(--gold)}.manifesto{font:400 clamp(22px,2vw,31px)/1.35 var(--serif);max-width:680px;margin:0;color:#d8d0c4}.hero-meta{display:flex;flex-wrap:wrap;gap:11px;color:#756d61;margin-top:42px;font:500 9px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.reading-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:250px minmax(0,760px);gap:80px;padding:110px 54px 140px;align-items:start}.dossier-rail{position:sticky;top:120px;display:flex;flex-direction:column;gap:18px}.rail-card,.evidence-card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.025),rgba(255,255,255,.008));box-shadow:var(--shadow);padding:24px}.rail-card{display:grid;grid-template-columns:1fr;gap:5px}.rail-label{font:600 8px var(--sans);letter-spacing:.19em;color:#6d665b;margin-top:16px}.rail-label:first-child{margin-top:0}.rail-value{font:500 11px var(--display);letter-spacing:.08em;color:#d9d0c3}.rail-value.status{color:var(--gold)}.evidence-card>span{font:600 8px var(--sans);letter-spacing:.19em;color:var(--blood);text-transform:uppercase}.evidence-card blockquote{font:italic 500 22px/1.25 var(--serif);color:var(--gold);margin:20px 0 12px}.evidence-card small{font:400 12px/1.4 var(--serif);color:#8e8578}.archive-note{font:400 13px/1.55 var(--serif);color:#70695f;margin:8px 4px}
+.story{font:400 21px/1.78 var(--serif);color:#cfc7bb;letter-spacing:.002em}.story>p{margin:0 0 1.22em}.story>p:first-child{font-size:28px;line-height:1.5;color:#e4ddd2}.story>p:first-child::first-letter{float:left;font:500 90px/.72 var(--display);color:var(--gold);padding:14px 13px 0 0}.story em{color:#dfd4c2}.story strong{font-weight:600;color:#f2eade}.story .dialogue{font-size:23px;color:#ece4d8;margin-top:1.5em;margin-bottom:1.5em}.story .micro{font:500 24px/1.35 var(--serif);color:#e6ded1}.story .name-reveal{font:500 54px/1 var(--display);letter-spacing:.06em;color:var(--gold);margin:55px 0;text-align:center}.myth-break{height:150px;display:flex;align-items:center;justify-content:center;gap:13px;color:#5e4b34}.myth-break i{display:block;width:60px;height:1px;background:linear-gradient(90deg,transparent,var(--line-strong))}.myth-break i:nth-of-type(2){background:linear-gradient(90deg,var(--line-strong),transparent)}.myth-break span{font:400 12px var(--display);color:var(--gold-soft)}.myth-break b{font:500 8px var(--sans);letter-spacing:.18em;color:#4f483e}
+.next-file{max-width:980px;margin:0 auto 150px;padding:70px 70px;border:1px solid var(--line);background:linear-gradient(120deg,rgba(91,17,17,.09),rgba(198,163,106,.03));position:relative;overflow:hidden}.next-file::before{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(198,163,106,.08);border-radius:50%;right:-180px;top:-180px}.next-kicker{font:600 9px var(--sans);letter-spacing:.24em;color:var(--blood);margin-bottom:18px}.next-file h2{font:500 34px/1.1 var(--display);margin:0 0 15px;color:#e7ded2}.next-file p{max-width:550px;font:400 20px/1.45 var(--serif);color:#90877a}.redacted{display:flex;gap:9px;margin-top:33px}.redacted i{height:7px;background:#2a2520}.redacted i:nth-child(1){width:130px}.redacted i:nth-child(2){width:55px}.redacted i:nth-child(3){width:170px}.redacted i:nth-child(4){width:83px}
+.site-footer{border-top:1px solid var(--line);min-height:180px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:35px 54px;color:#6e675c}.footer-sigil{font:500 18px var(--display);color:var(--gold)}.site-footer p{font:400 14px var(--serif);text-align:center}.site-footer a{justify-self:end;font:500 9px var(--sans);letter-spacing:.16em;text-decoration:none;color:#837a6e}.site-footer a:hover{color:var(--gold)}
+.archive-drawer{position:fixed;inset:0;z-index:150;display:none}.archive-drawer.open{display:block}.drawer-backdrop{position:absolute;inset:0;border:0;background:rgba(0,0,0,.72);backdrop-filter:blur(6px)}.drawer-panel{position:absolute;right:0;top:0;bottom:0;width:min(520px,92vw);background:#0d0b09;border-left:1px solid var(--line-strong);box-shadow:-40px 0 100px rgba(0,0,0,.6);padding:45px;animation:slide .28s ease both}@keyframes slide{from{transform:translateX(30px);opacity:0}to{transform:none;opacity:1}}.drawer-head{display:flex;justify-content:space-between;align-items:start;padding-bottom:28px;border-bottom:1px solid var(--line)}.drawer-head small{font:600 8px var(--sans);letter-spacing:.2em;color:var(--gold)}.drawer-head h2{font:500 30px var(--display);margin:8px 0 0}.drawer-close{border:1px solid var(--line);width:38px;height:38px;border-radius:50%;background:transparent;color:#aaa096;font-size:24px;cursor:pointer}.file-list{display:flex;flex-direction:column;margin-top:24px}.file-card{display:grid;grid-template-columns:45px 1fr auto;gap:18px;align-items:center;padding:23px 0;border-bottom:1px solid var(--line);text-decoration:none}.file-card>span{font:500 10px var(--sans);color:#625b50}.file-card small{display:block;font:600 7px var(--sans);letter-spacing:.18em;color:var(--blood);margin-bottom:6px}.file-card strong{display:block;font:500 18px var(--display);letter-spacing:.04em}.file-card em{font:italic 400 14px var(--serif);color:#81786b}.file-card>b{font-weight:400;color:var(--gold)}.file-card.active:hover strong{color:var(--gold)}.file-card.locked{opacity:.35}.drawer-foot{position:absolute;left:45px;right:45px;bottom:40px;font:italic 400 17px/1.4 var(--serif);color:#5e574e}
+@media (max-width:900px){.site-header{padding:0 20px;grid-template-columns:1fr auto}.language-tabs{grid-row:2;grid-column:1/-1;position:absolute;top:61px;left:50%;transform:translateX(-50%);background:#0b0908}.archive-button{font-size:0}.archive-button span{font-size:16px}.dossier-hero{min-height:auto;padding:120px 26px 80px;grid-template-columns:1fr;text-align:center}.hero-sigil{width:min(76vw,370px);order:2;opacity:.8}.hero-copy{margin:auto}.hero-meta{justify-content:center}.reading-grid{grid-template-columns:1fr;padding:70px 24px 100px;gap:50px}.dossier-rail{position:relative;top:auto;display:grid;grid-template-columns:1fr 1fr}.archive-note{grid-column:1/-1}.story{font-size:20px}.next-file{margin:0 22px 100px;padding:45px 28px}.site-footer{grid-template-columns:1fr;text-align:center}.site-footer a,.footer-sigil{justify-self:center}.drawer-panel{padding:28px}.drawer-foot{left:28px;right:28px}}
+@media (max-width:560px){.site-header{height:62px}.brand{font-size:13px;letter-spacing:.1em}.brand-mark{width:27px;height:27px}.language-tabs{top:51px}.dossier-hero{padding-top:115px}.hero-copy h1{font-size:58px}.subtitle{font-size:27px}.manifesto{font-size:21px}.reading-grid{padding-left:20px;padding-right:20px}.dossier-rail{grid-template-columns:1fr}.archive-note{grid-column:auto}.story{font-size:19px;line-height:1.72}.story>p:first-child{font-size:23px}.story .dialogue{font-size:21px}.story .name-reveal{font-size:40px}.myth-break{height:115px}.next-file h2{font-size:28px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+.dossier-hero{grid-template-columns:minmax(0,4fr) minmax(0,6fr)}
+.hero-copy h1{font-size:clamp(48px,7.8vw,118px)}
+.story .song{padding-left:1.15em;border-left:1px solid var(--gold-soft);line-height:1.62;margin-block:1.8em}
+.story .song em,.next-kicker{color:var(--gold)}
+.story .dialogue+.dialogue{margin-top:-.55em}
+.story>p:last-child{font-size:1.65em;color:var(--gold);margin:1.5em 0 0}
+.myth-break b{color:var(--gold-soft);font-size:11px}
+.next-file a{position:relative;z-index:1;text-decoration-thickness:1px;text-underline-offset:.2em}
+.hero-meta,.file-card small,.file-card>span,.file-card em{color:#af996f}
+.rail-value{line-height:1.6}
+@media(max-width:900px){.dossier-hero{grid-template-columns:1fr}.hero-copy h1{font-size:clamp(38px,14vw,88px)}.hero-sigil{width:min(52vw,280px)}}
+@media print{.grain,.site-header,.reading-progress,.archive-drawer,.next-file,.site-footer,.hero-sigil,.dossier-rail{display:none}.dossier-hero,.reading-grid,.story{display:block;padding:0;min-height:0}.story>p{font-size:12pt!important;line-height:1.35;margin-block:.75em}.myth-break{height:45px;break-after:avoid}html,body{background:white}body *{color:black!important}}
+</style>
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><i></i></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="MithyLeaks home">
+      <span class="brand-mark" aria-hidden="true">Μ</span>
+      <span>MITHY<span>LEAKS</span></span>
+    </a>
+    <nav class="language-tabs" aria-label="Language">
+      <button class="active" data-lang="tr">TR</button>
+      <button data-lang="en">EN</button>
+      <button data-lang="la">LAT</button>
+    </nav>
+    <button class="archive-button" id="archiveOpen">ARCHIVE <span>☰</span></button>
+  </header>
+
+  <main id="top">
+<section class="language-panel" data-panel="tr" lang="tr">
+<header class="dossier-hero">
+<div class="hero-sigil" aria-hidden="true"><svg viewBox="0 0 300 300" fill="none" stroke="currentColor" stroke-width=".8" aria-hidden="true">
+<circle cx="150" cy="150" r="132" opacity=".34"/><circle cx="150" cy="150" r="126" opacity=".66"/><circle cx="150" cy="150" r="120" stroke-dasharray=".55 4.15" stroke-width="2" opacity=".5"/>
+<path d="M150 10v26m0 228v26M10 150h26m228 0h26" opacity=".55"/>
+<path d="M50 215L214 143l36 72M64 223l144-64 28 64M81 230l119-52 17 41M98 236l96-41 10 20M120 240l68-29" opacity=".65"/>
+<path d="M50 215L214 143l36 72" stroke-width="1.7"/>
+<circle cx="142" cy="135" r="36.72" stroke-width="1.5"/>
+<path d="M132 100a35 35 0 0 1 34 61 36 36 0 0 1-50-1c38 20 79-33 16-60Z" fill="currentColor" opacity=".22"/>
+<path d="M114 136a28 28 0 0 1 25-28M120 136a22 22 0 0 1 15-21" opacity=".66"/>
+<path transform="translate(61 134) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(80 96) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(110 69) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(150 58) scale(1.2)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(190 69) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(220 96) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(239 134) scale(0.63)" opacity="0.48" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/>
+</svg></div>
+<div class="hero-copy"><div class="eyebrow">DOSYA 002 · SIZDIRILMIŞ MİT</div><h1>SİSİFOS</h1>
+<p class="subtitle">Bir Daha</p><p class="manifesto">Kayanın düştüğünü gören çoktur. Kayanın ardından Sisifos’un da indiğini kim görmüştür?</p>
+<div class="hero-meta"><span>MYTH–002</span><span>∙</span><span>2819 sözcük</span><span>∙</span><span>15 fragman</span></div></div></header>
+<div class="reading-grid"><aside class="dossier-rail">
+<div class="rail-card">
+<div class="rail-label">ARŞİV</div><div class="rail-value">MYTH–002</div>
+<div class="rail-label">DURUM</div><div class="rail-value status">SIZDIRILDI</div>
+<div class="rail-label">ÖZNE</div><div class="rail-value">SİSİFOS</div>
+<div class="rail-label">İZ</div><div class="rail-value">MEROPE / THANATOS / ORPHEUS</div>
+<div class="rail-label">OKUMA</div><div class="rail-value">≈ 14 dk</div>
+</div>
+<div class="evidence-card"><span>KALAN İZ</span><blockquote>“Kaçıncı ölümünü soruyorsun?”</blockquote><small>MEROPE · § 01 §</small></div></aside>
+<article class="story">
+<p>Orpheus’un, yılan sokmasıyla ölen karısını geri almak için Hades’in ülkesine indiği söylenir.</p>
+<p>Tanrıların ona Eurydike’yi bağışladıkları, yeryüzüne varıncaya dek ardına bakmamasını buyurdukları…</p>
+<p>Ve gün ışığına birkaç adım kala Orpheus’un dönüp baktığı söylenir.</p>
+<p>Eurydike’yi ikinci kez nasıl yitirdiğini herkes bilir.</p>
+<p>O gün bir başka kadını kocasına kavuşturduğunu pek az insan bilir.</p>
+<div class="myth-break" id="tr-01"><span>§</span><i></i><b>01</b><i></i><span>§</span></div>
+<p>Orpheus, yeraltına inen yolun başında lirinin kopan telini bağlarken bir kadın gelir, yanına oturur.</p>
+<p class="dialogue">“Orada kime çalacaksın?”</p>
+<p class="dialogue">“Hades’e.”</p>
+<p class="dialogue">“Güzel çalar mısın?”</p>
+<p>Orpheus başını kaldırır.</p>
+<p>Ömründe ilk kez biri ona güzel çalıp çalmadığını sormaktadır.</p>
+<p class="dialogue">“Kimin için soruyorsun?”</p>
+<p class="dialogue">“Kocam için.”</p>
+<p class="dialogue">“Öleli çok mu oldu?”</p>
+<p>Kadın düşünür.</p>
+<p class="dialogue">“Kaçıncı ölümünü soruyorsun?”</p>
+<p>Orpheus elindeki teli bırakır.</p>
+<p>Kadın, “Şu türküyü de çalar mısın orada?” der.</p>
+<p class="song"><em>Yedi kandil yanar gökte,</em><br><em>Altısı yol gösterir.</em><br><em>Ya yedinci, ya yedinci?</em></p>
+<p>Orpheus bekler.</p>
+<p>Kadın susar.</p>
+<p>Kopan teli bağlar Orpheus. Üç dizeyi bir bir çalar. Dördüncüsüne geçecekken kadın elini tellerin üstüne koyar.</p>
+<p class="dialogue">“Buraya dek.”</p>
+<p class="dialogue">“Daha bitmedi ki.”</p>
+<p class="dialogue">“Biliyorum.”</p>
+<p class="dialogue">“Ya gerisini kim söyleyecek?”</p>
+<p class="dialogue">“Kocam.”</p>
+<div class="myth-break" id="tr-02"><span>§</span><i></i><b>02</b><i></i><span>§</span></div>
+<p>Kadının adı Merope’dir.</p>
+<p>Gök kubbeyi omuzlarında taşıyan Atlas’ın yedi kızından biri.</p>
+<p>Altı kız kardeşi tanrıları sever. İçlerinden yalnız Merope bir ölümlüyle evlenir. Derler ki yıldızı bu yüzden ötekilerden sönüktür.</p>
+<p>Utanırmış.</p>
+<p>Bunu söyleyenlerin hiçbiri Merope’yle Sisifos’u aynı sofrada görmemiştir.</p>
+<p>Adam su içse Merope güler.</p>
+<p>Bir başkası bir şey anlatırken Merope onu dinler, Sisifos’a bakar.</p>
+<p>Bir akşam kız kardeşlerinden biri dayanamaz.</p>
+<p class="dialogue">“Bari adam sana baktığında başını çevir.”</p>
+<p class="dialogue">“Neden?”</p>
+<p class="dialogue">“Anlayacak.”</p>
+<p>Merope’nin yüzü düşer.</p>
+<p class="dialogue">“Daha anlamadı mı?”</p>
+<p>Merope’nin bir ölümlüyle evlendiği doğrudur.</p>
+<p>Sisifos’un ölümlü kaldığına gelince…</p>
+<p>Buna en uzun zaman inanan, Sisifos’un kendisidir.</p>
+<div class="myth-break" id="tr-03"><span>§</span><i></i><b>03</b><i></i><span>§</span></div>
+<p>O vakitler atları bol Korinthos’un kralıdır Sisifos.</p>
+<p>Şehrin surları tamamlanınca ustaların hakkını öder. Sonra bir kese altın daha getirtir.</p>
+<p class="dialogue">“Bu da bu gece şehre nöbetçilere yüzünü göstermeden girecek ilk adamın.”</p>
+<p>Sabahleyin keseyi bir çoban alır.</p>
+<p>Kralı surların dibine götürür. Yağmur suyunun aktığı bir delik gösterir. Bir taş oynatır yerinden. Önce değneğini geçirir, sonra kendisi geçer.</p>
+<p>Sisifos gediği kapattırır. Akşam meydana bir kese altın daha koydurur.</p>
+<p>O gece iki kardeş, babalarının ölüsünü aile mezarlığına götüreceklerini söyleyip açtırırlar kapıyı. Nöbetçiler ikisini de tanırlar. Bir tek ölünün yüzündeki örtüyü kaldırmaya elleri varmaz.</p>
+<p>Ertesi sabah altını almaya üç kişi gelir.</p>
+<p>Babaları da payını istemektedir.</p>
+<p>Böyle böyle bir gece gelir, keseye kimse el sürmez.</p>
+<p>Ertesi gece de.</p>
+<p>Üçüncü sabah Sisifos altınları kaldıracakken bir yabancı elini kesenin üstüne koyar.</p>
+<p class="dialogue">“Sen nereden girdin?” der kral.</p>
+<p class="dialogue">“Ben hep içerideydim.”</p>
+<p>Sabah güneşinde adamın gölgesi yoktur.</p>
+<p>Sisifos başını eğer.</p>
+<p>Hades keseyi avucunda tartar.</p>
+<p class="dialogue">“Benim de bir kapım var.”</p>
+<div class="myth-break" id="tr-04"><span>§</span><i></i><b>04</b><i></i><span>§</span></div>
+<p>Ölüler, yeryüzüne dönebilmek için tanrıların aklına gelmeyen şeyler düşünürler.</p>
+<p>Hades, hamurunu yoğurup da ekmeğini fırına veremeden ölen bir kadını anlatır. Kızının düğününe bir gün kalmıştır. Teknedeki hamur taşacak diye yalvar yakar bir geceliğine izin almıştır kadın.</p>
+<p class="dialogue">“Geri dönmedi mi?”</p>
+<p class="dialogue">“Döndü. Tekneyi kaldırmaya gücü yetmemiş. Kocasını da istedi.”</p>
+<p class="dialogue">“Verdin mi?”</p>
+<p class="dialogue">“Önce yalnız onu verdim. Sonra oğlakları kim çevirecek, sofraları kim kuracak…”</p>
+<p>Sisifos güler.</p>
+<p class="dialogue">“Kaç kişi gitti düğüne?”</p>
+<p class="dialogue">“O yıl köyde ölenlerin hepsi.”</p>
+<p>Hades, Sisifos’tan kapısını beklemesini ister.</p>
+<p class="dialogue">“Dile benden ne dilersen.”</p>
+<p class="dialogue">“Karımın yaşadığı kadar yaşamak isterim.”</p>
+<p class="dialogue">“Karın ölümsüz.”</p>
+<p class="dialogue">“Biliyorum.”</p>
+<p>Hades keseyi krala uzatır.</p>
+<p class="dialogue">“Kapımı dışarıdan beklemekle bunca uzun bir ömrü hak edemezsin.”</p>
+<p>Sisifos, çobanın değneğini geçirdiği deliği düşünür.</p>
+<p class="dialogue">“Öyleyse beni içeri koy.”</p>
+<p>İşte o sabah böyle anlaşırlar.</p>
+<p>Sisifos bir ölü gibi içeri girecek, dirilerin arasına dönmenin türlü yollarını arayacaktır. Bulduğu her gediği Hades kapatacaktır.</p>
+<p class="dialogue">“Ya senden evvel davranır da çıkarsam?”</p>
+<p class="dialogue">“Kendi ayağınla eşiği aştığın gün azatsın. Ondan sonra hiçbir tanrı seni geri çağıramaz.”</p>
+<p>Hades’in bir şartı vardır.</p>
+<p>Sisifos içeride bir ölü kadar çaresiz kalacaktır. Kapının sırrını, ölümsüzlüğünü, o sabah verdikleri sözü unutacaktır.</p>
+<p class="dialogue">“Karımı da mı?”</p>
+<p class="dialogue">“Onu hatırlarsan seslenirsin.”</p>
+<p class="dialogue">“Gelir.”</p>
+<p class="dialogue">“Bilirim. Onun için hiçbir ölümsüz seni dışarı taşıyamaz. Sana kim olduğunu, nerede bulunduğunu, nereden çıkacağını söyleyemez. Başkasına da söyletemez.”</p>
+<p>Sisifos elini uzatır.</p>
+<p>Hades elini sıkar.</p>
+<p>Böylelikle Sisifos’a ölümsüzlük bahşedilir.</p>
+<p>Onu unutmasına bir gece vardır.</p>
+<div class="myth-break" id="tr-05"><span>§</span><i></i><b>05</b><i></i><span>§</span></div>
+<p>Korinthos’un taş basamaklarını ikişer ikişer çıkar Sisifos. Sanır ki haberi duyunca Merope sevinçten ne yapacağını bilemeyecek.</p>
+<p>Merope, kocasının ertesi gün giyeceği gömleği dizlerine yayar. Omzunda incelen yere içten bir parça bez diker.</p>
+<p class="dialogue">“Ne zaman döneceksin?”</p>
+<p class="dialogue">“Kapıdan çıkınca.”</p>
+<p class="dialogue">“Onu duydum.”</p>
+<p>İğnenin ucuyla bir düğümü çözmeye uğraşır.</p>
+<p class="dialogue">“Ne zaman?”</p>
+<p>Sisifos yanına oturur.</p>
+<p class="dialogue">“Bir gün senin kucağında ihtiyar bir adam olarak öleceğim diye nasıl korktuğumu bilir misin?”</p>
+<p class="dialogue">“Ben de o gün geldiğinde seni kucağımda tutacak kadar kuvvetim olsun diye dua ederim.”</p>
+<p>Sisifos’un yolda söylemeye hazırlandığı onca söz uçup gider.</p>
+<p class="dialogue">“Biraz ayrı kalacağız,” der sonunda. “Sonra hep beraberiz.”</p>
+<p>Merope ipliği dişleriyle koparır.</p>
+<p class="dialogue">“Çabuk dön öyleyse. Birlikte geçireceğimiz zamandan yiyip durma.”</p>
+<p>Gün kavuşurken kız kardeşleri Merope’yi almaya gelirler.</p>
+<p>Atlas’ın kızları her akşam göğün yedi kandilini yakarlar. Her biri kendi ışığını saçlarından çözer, yerine asar. Tan ağarıncaya dek başında bekler. Yedi ışığı bir arada gören Atlas bilir ki kızları yerlerindedir.</p>
+<p>Seher vakti Merope, ışığını saçlarına sarıp kocasına döner.</p>
+<p>Korinthos’ta herkesin uyandığı saat, kralın evinde kepenklerin kapandığı saattir.</p>
+<p>Sisifos o saati pek sever.</p>
+<p>Merope saçını örerken dizlerinde küçük bir gümüş ayna tutar. Azıcık eğdi mi aynayı kocasını görür. Sisifos da hâlâ kendisine bakıyor mu diye aynaya bakar.</p>
+<p>Sonra Merope başını onun göğsüne koyar. Geceden kalma bir türkü tutturur. Çoğu sabah üçüncü dizeyi söyler söylemez uykuya dalar Merope. Son dize Sisifos’a kalır.</p>
+<p>Ayrılacakları sabah da öyle başlar Merope.</p>
+<p class="song"><em>Yedi kandil yanar gökte,</em><br><em>Altısı yol gösterir.</em><br><em>Ya yedinci, ya yedinci?</em></p>
+<p>Bu defa uykusu yoktur. Yine de susar.</p>
+<p>Sisifos eğilir. Karısının açık gözlerine bakarak tamamlar türküyü.</p>
+<p class="song"><em>O da yolumu gözler.</em></p>
+<div class="myth-break" id="tr-06"><span>§</span><i></i><b>06</b><i></i><span>§</span></div>
+<p>Hades, karısının elini henüz bırakmamış olan Sisifos’un alnına dokunur.</p>
+<p>Sisifos eline bakar. Parmaklarını usulca açar.</p>
+<p>Kapının önünde ağlayan kadına yol verir.</p>
+<p class="dialogue">“Önce siz geçin.”</p>
+<p>Merope olduğu yerde kalır.</p>
+<p>Kapı kapanır.</p>
+<p>İlk ömründe Sisifos o kapıyı bir daha bulamaz.</p>
+<p>İkincisinde bulur. Eşiğine vardığında yürümeye ömrü kalmamıştır.</p>
+<p>Üçüncüsünde daha gençtir. Bu kez de üç başlı köpeği uyutamaz.</p>
+<p>Bir sonrakinde iki başını uyutur. Üçüncü baş, öteki ikisinin uykusunu beklermiş gibi açar gözlerini.</p>
+<p>Böyle nice ömür geçer. Her biri bittiğinde Hades, Sisifos’un alnına dokunur. Ne yaşadıysa silinir gider.</p>
+<p>Bir sabah Sisifos yatağından kalkmaz.</p>
+<p>Hades yanına oturur.</p>
+<p class="dialogue">“Ne oldu?”</p>
+<p class="dialogue">“Yoruldum.”</p>
+<p class="dialogue">“Daha bugün başladın.”</p>
+<p>Sisifos gözlerini kapatır.</p>
+<p class="dialogue">“Ama öyle hissetmiyorum.”</p>
+<p class="dialogue">“Ne yapacaksın peki?”</p>
+<p class="dialogue">“Duracağım…”</p>
+<p>O gün tanrılar uzun uzun konuşurlar.</p>
+<p>İçlerinden biri, hiçbir vakit başaramadığı bir işi insanın ne kadar sürdürebileceğini sorar.</p>
+<p>Bir diğeri, vaktiyle bir kez başarmışsa ölünceye dek sürdüreceğini söyler.</p>
+<p>O gece Sisifos’a iki zafer armağan ederler.</p>
+<p>Birinde Thanatos’u zincire vurur.</p>
+<p>Diğerinde Hades’i kandırır.</p>
+<p>İşte Sisifos’un kendi ağzından dinlediğimiz iki hikâye bunlardır.</p>
+<p>İkisini de hatırlar.</p>
+<p>İkisini de yaşamamıştır.</p>
+<div class="myth-break" id="tr-07"><span>§</span><i></i><b>07</b><i></i><span>§</span></div>
+<p>Ertesi sabah, Ölüm’ü kendi zinciriyle bağladığını hatırlayan adam, bir kapıyı da kendi menteşeleriyle alt edebileceğini düşünür.</p>
+<p>Merope, yeryüzünde eşiğe kulağını dayamış, içeriden gelen çekiç seslerini dinler.</p>
+<p class="dialogue">“Ne yapıyor?” diye sorar nöbetçiye.</p>
+<p class="dialogue">“Kapının kanatlarını söktü. Ters takıyor. İçerisi dışarısı olacakmış.”</p>
+<p>Çekiç sesleri kesilir.</p>
+<p>Merope kapıdan bir adım geri çekilir. Kocasının çıkacağı yerde durmasın diye.</p>
+<p>O sabah pek kısa bir süre için Ölüler Diyarı’nın içiyle dışı yer değiştirir.</p>
+<p>Hades, Sisifos eşiği aşamadan kanatları eski yerine taktırır.</p>
+<p>Merope, ayağının dibinde bir tutam otun kıpırdadığını görür.</p>
+<p>Az sonra toprağın altından yine o ses gelir.</p>
+<p>Sisifos bu kez eşiğin altını kazmaktadır.</p>
+<div class="myth-break" id="tr-08"><span>§</span><i></i><b>08</b><i></i><span>§</span></div>
+<p>Gün gelir, tanrılar Sisifos’a yetişemez olurlar.</p>
+<p>Kapılara bir kez açıldıkları yerden bir daha açılmamayı öğretirler. Yollara, ardında iz bırakmadan kaybolmayı. Irmaklara, karşı kıyıya varmak üzere olan adamın önünde yatak değiştirmeyi.</p>
+<p>Bir de dağ yükseltirler yeraltında. Eteğine koca bir kaya koyarlar.</p>
+<p>Artık Sisifos’un her ömründe ne kadar yol aldığını görmek için tanrıların dağa bakmaları yetecektir.</p>
+<p>Onların gördüğü, omzunu bir kayaya dayamış, adım adım yokuşu çıkan bir adamdır.</p>
+<p>Sisifos ise ne dağı görür ne kayayı.</p>
+<p>Bir evde doğar. Bir kadının sütünü emer. Yürür, sever, ihtiyarlar.</p>
+<p>Ömrü tükenirken kaya doruğa varır, oradan yuvarlanıp aşağı düşer.</p>
+<p>Taş yere vurduğunda Sisifos hâlâ dağın sınırları içindeyse, Hades’in eliyle sildiğini artık taş siler.</p>
+<p>Geriye iki zafer kalır.</p>
+<p>Bir de ruhuna işleyenler.</p>
+<p>Nitekim Sisifos ilk kez eline aldığı küreği suya nasıl daldıracağını, ilk kez kucağına aldığı çocuğun başını nereden tutacağını bilir.</p>
+<p>Başlangıçta kayanın durduğu her yerde tanrılar eğilip bakarlar.</p>
+<p>Bir keresinde taş yolun yarısında üç gün üç gece kımıldamaz.</p>
+<p>Sisifos’un küçük oğlu hastadır.</p>
+<p>Kulağını çocuğun göğsüne dayamış, soluklarını saymaktadır.</p>
+<p>Dördüncü gün çocuk gözlerini açar. Babasının sakalından tutup çeker.</p>
+<p>Yukarıda tanrılardan biri ötekine seslenir.</p>
+<p class="dialogue">“Yürüyor.”</p>
+<div class="myth-break" id="tr-09"><span>§</span><i></i><b>09</b><i></i><span>§</span></div>
+<p>Sisifos bir ömründe gemi yapar.</p>
+<p>Bir başkasında su değirmenleri kurar.</p>
+<p>Birinde çok güzel bir adamı sever. İhtiyarladığında o adamın yüzünü hatırlayamaz da iki ön dişinin arasından ıslık çalmaya çalışırken çıkardığı gülünç sesi hatırlar.</p>
+<p>Birinde kardeşi Salmoneus’u öldürmek ister.</p>
+<p>Apollon, Salmoneus’un kızı Tyro’dan iki oğlu olursa babalarının öcünü onların alacağını söyler.</p>
+<p>Tyro, Sisifos’tan iki oğlan doğurur.</p>
+<p>Çocuklarının ne için dünyaya getirildiklerini öğrendiğinde onları bir köylüyle karısına emanet eder.</p>
+<p>Sonra herkese oğullarını öldürdüğünü söyler.</p>
+<p>Sisifos yıllar sonra Tyro’yu bir tarlanın kıyısında, iki delikanlının ekin biçişini seyrederken bulur.</p>
+<p class="dialogue">“Hangisi büyük?” diye sorar.</p>
+<p>Tyro ürker.</p>
+<p>Sisifos onun yanına oturur.</p>
+<p>Uzun süre konuşmazlar.</p>
+<p>Karşılarında, ekinleri kuşlardan korusun diye dikilmiş, içi saman dolu bir korkuluk vardır. Bir serçe korkuluğun koluna konar.</p>
+<p class="dialogue">“Şu soldaki,” der sonunda Tyro.</p>
+<p class="dialogue">“İyi ki söylemedin,” der Sisifos.</p>
+<p class="dialogue">“Neyi?”</p>
+<p class="dialogue">“Yaşadıklarını. O vakit bulsaydım ellerine birer kılıç verirdim.”</p>
+<p>Delikanlılardan biri elindeki orağı bırakır. Yanlarında getirdikleri testiyi alıp onlara doğru yürür.</p>
+<p class="dialogue">“Kim olduğumu biliyorlar mı?” diye sorar Sisifos.</p>
+<p class="dialogue">“Hayır.”</p>
+<p class="dialogue">“Peki senin?”</p>
+<p>Tyro cevap veremeden delikanlı yanlarına gelir.</p>
+<p>Testiyi önce Tyro’ya uzatır.</p>
+<p>Tyro suyu içerken tarlanın öteki ucundan bir kadın seslenir.</p>
+<p>Delikanlı başını çevirir.</p>
+<p class="dialogue">“Geliyorum, anne!”</p>
+<p>Tyro testiyi yüzünden indirmez.</p>
+<p>Sisifos oğlunun uzaklaşmasını bekler.</p>
+<p>Sonra elini Tyro’nun omzuna koyar.</p>
+<p>Yukarıdan bakıldığında kaya küçük bir tümseği aşmıştır.</p>
+<div class="myth-break" id="tr-10"><span>§</span><i></i><b>10</b><i></i><span>§</span></div>
+<p>Bütün bunları tanrılar da görebilirlerdi.</p>
+<p>Eğilip bakmaları yeterdi.</p>
+<p>Zamanla kayanın yerini bilmek onlara yetti.</p>
+<p>Dağın eteğinde, vaktiyle Hades’in oturduğu yerde şimdi yalnızca bir ses vardır.</p>
+<p><em>Bir daha.</em></p>
+<p><em>Az kaldı.</em></p>
+<p><em>Bu kez rüzgârı arkana aldın.</em></p>
+<p><em>Bak, su çekilmiş.</em></p>
+<p><em>Daha önce de başardın.</em></p>
+<p>Sisifos her defasında dönüp bakar.</p>
+<p>Gerçekten su çekilmiştir.</p>
+<p>Rüzgâr da arkasından esiyordur.</p>
+<p>Daha önce iki kez başarmış bir adam, üçüncüsünde suyun çekildiğini görüp de nasıl geri döner?</p>
+<p>Denemelidir.</p>
+<p>Bir gün tanrıların sofrasında Merope’nin duymayı beklediği ad nihayet birinin aklına gelir.</p>
+<p class="dialogue">“Sisifos ne yapıyor?”</p>
+<p>Sofranın dağa bakan ucunda oturan tanrı başını çevirir.</p>
+<p class="dialogue">“Devam ediyor.”</p>
+<p>Yemeğe dönerler.</p>
+<p>O gece Merope kandilinin başından dağa bakar.</p>
+<p>Kayanın iki parmak yol aldığı sürede kocasının saçları ağarmıştır.</p>
+<p>Tan ağarırken kız kardeşlerinden biri, karısını geri almak için bir ozanın diri diri Hades’in ülkesine ineceğini söyler.</p>
+<p>Adı Orpheus’tur.</p>
+<p>Merope, kocasıyla Hades’in ahdini bilir. Ne Sisifos’a kim olduğunu söyleyebilir ne ozanı aracı kılıp ona yol gösterebilir.</p>
+<p>Ya bir sual?</p>
+<p>Cevabını her seher vakti Sisifos’un verdiği bir sual…</p>
+<p>Saçlarını toplamaya bile vakit bulamadan yola düşer.</p>
+<p>Orpheus’u, yeraltına inen yolun başında, lirinin kopan telini bağlarken bulur.</p>
+<div class="myth-break" id="tr-11"><span>§</span><i></i><b>11</b><i></i><span>§</span></div>
+<p>Orpheus, Hades’in önünde Eurydike’nin yarım kalan ömrünü dilerken, Sisifos bin yetmiş birinci ömrünün sonuna varmıştır.</p>
+<p>Oğullarıyla torunlarının arasında sofrada oturur. Dizlerinde uyuyan küçük kızın saç örgüsü kolunun altında kalmıştır.</p>
+<p>Avludan bir lir sesi gelir.</p>
+<p class="dialogue">“Duymuyor musunuz?”</p>
+<p class="dialogue">“Neyi, baba?”</p>
+<p>Orpheus, türküsüne o sabah öğrendiği üç dizeyi katar.</p>
+<p class="song"><em>Yedi kandil yanar gökte,</em><br><em>Altısı yol gösterir.</em><br><em>Ya yedinci, ya yedinci?</em></p>
+<p>Susar.</p>
+<p>Hades, Orpheus’un yüzüne bakar.</p>
+<p>Persephone, Hades’e.</p>
+<p>Türkünün gerisini dağın yamacından ihtiyar bir adam söyler.</p>
+<p class="song"><em>O da yolumu gözler.</em></p>
+<p>Sofradakilerden biri güler.</p>
+<p class="dialogue">“Kim gözler, baba?”</p>
+<p>Sisifos ağzını açar.</p>
+<p>Bir başka sofra gelir gözlerinin önüne.</p>
+<p>Genç bir kız, karşısına oturmuş, o su içse gülmektedir.</p>
+<p>Kız kardeşi eğilip kulağına bir şey fısıldar.</p>
+<p class="dialogue">“Daha anlamadı mı?”</p>
+<p>O gün her kelimeyi duyduğunu hatırlar Sisifos. Kız biraz daha kendisine baksın diye anlamazlıktan geldiğini…</p>
+<p>Seher vakti göğsünde uyuyakalan kadını hatırlar.</p>
+<p>Son sabah uyanık olduğu hâlde üçüncü dizede susuşunu…</p>
+<p>İpliği koparan dişlerini…</p>
+<p>Elini omzuna götürür.</p>
+<p>Parmaklarının altında Merope’nin dikişi vardır.</p>
+<p>Sisifos ayağa kalkmak ister.</p>
+<p>Önce, küçük kızı uyandırmadan, kolunun altından saç örgüsünü usulca kurtarır.</p>
+<p>Sofra kaybolur.</p>
+<p>Avlu kaybolur.</p>
+<p>Yaşlı adam bir dağın yamacında, iki eliyle koca bir kayaya dayandığını görür.</p>
+<p>O sırada Ixion’un çarkı durur. Tantalos suya eğilmez. Danaos’un kızları testilerini yere bırakırlar.</p>
+<p>Sisifos da yükünün üzerine oturur.</p>
+<p>Ve oturduğu yerde binlerce insanın adını hatırlar.</p>
+<p>Islık çalamayan adamın yüzünü…</p>
+<p>Tyro’nun oğullarından hangisinin büyük olduğunu…</p>
+<p>Küçük oğlunun bir gecede kaç kez soluk aldığını…</p>
+<p>Kapının önünde ağlayan karısına bir yabancı gibi yol verdiğini…</p>
+<p>Sonra, nedense, Thanatos’un bileklerine geçirdiği zincir gelir aklına.</p>
+<p>Zinciri tutan ellerini, omuzlarını, eğilmiş başını görür.</p>
+<p>Hades’i kandırıp da gün ışığına çıktığı vakit rüzgârda dalgalanan kızıl pelerinini görür.</p>
+<p>İki zaferinde de kendi yüzünü görür Sisifos.</p>
+<p class="dialogue">“Hangi durgun suya eğildim de gördüm o gün yüzümü?” der.</p>
+<p>Ne bir su vardır o iki hatırada ne de bir ayna.</p>
+<p>Dağın eteğinden bir ses gelir.</p>
+<p><em>Daha önce de başardın.</em></p>
+<p>Sisifos aşağıya bakar.</p>
+<p>Kimsecikler yoktur.</p>
+<p>Bin yetmiş bir ömür boyunca yaşadığı her şeyi unutmuş, yaşamadığı iki şeyden cesaret almıştır.</p>
+<p>Şimdi Korinthos’un surlarını, bir kese altını ve Hades’ten dilediği ömrü de hatırlar.</p>
+<p>Hades sözünü tutmuştur.</p>
+<p>Sisifos karısı yaşadığı sürece yaşayacaktır.</p>
+<p>O an ilk kez, bu dağda ne kadar kalabileceğini anlar.</p>
+<div class="myth-break" id="tr-12"><span>§</span><i></i><b>12</b><i></i><span>§</span></div>
+<p>Lirin son teli sustuğunda kaya geriye kayar.</p>
+<p>Sisifos omzunu dayar, iter.</p>
+<p>Az ileride bir çizgi aydınlık belirir.</p>
+<p>Ellerini çeker.</p>
+<p>Aydınlık söner.</p>
+<p>Bir daha iter.</p>
+<p>Kapı aralanır.</p>
+<p>Hades’in, ölüler ülkesinin kapısına kimi bekçi koyduğunu nihayet anlar Sisifos.</p>
+<p>Kaya yükseldikçe kapı açılmakta, durduğunda kapanmaktadır.</p>
+<p>Doruğa bir adam boyu kalmıştır.</p>
+<p>Bir eliyle yüküne dayanmış, ötekiyle kapıya uzanırken, dağın eteğindeki ses konuşur.</p>
+<p><em>Az kaldı.</em></p>
+<p>Sisifos, “Biliyorum,” diyecek olur.</p>
+<p>Sonra o sesi tanır.</p>
+<p>Hades’in sesidir.</p>
+<p class="dialogue">“Burada mısın?”</p>
+<p><em>Az kaldı.</em></p>
+<p class="dialogue">“Hades?”</p>
+<p><em>Az kaldı.</em></p>
+<p>Tanrı çoktan gitmiş, sesi işinin başında kalmıştır.</p>
+<p>Sisifos kapıya uzattığı elini indirir.</p>
+<p class="dialogue">“Madem sen kendi yerine sesini bıraktın…”</p>
+<p>Sözünü yarıda keser.</p>
+<p>Karşı yamaçta Ixion’un tekerleği yeniden dönmeye başlar.</p>
+<p>Sisifos tekerleğe bakar.</p>
+<p>Sonra, delik bir küpü doldurabilmek için boyuna su taşıyan kadınlara…</p>
+<p class="dialogue">“Bunca su nereye gidiyor?” diye sorar.</p>
+<p>Kadınlardan biri küpün altını gösterir.</p>
+<p class="dialogue">“Boşa.”</p>
+<p>Sisifos eğilip bakar.</p>
+<p class="dialogue">“Yazık,” der.</p>
+<p>Vaktiyle gemi yaptığı elleriyle bir halat örer. Değirmen kurduğu elleriyle bir çark yontar.</p>
+<p>Kayanın altına bir kama sürer. Halatı çevresinden geçirir, ucunu yukarıda bir makaradan aşırıp çarkın miline sarar.</p>
+<p>Dingile bir mandal takar. Kaya tepeye vardığında mandal atacak, halat boşalacaktır. Taş aşağıya vardığında gerilen ip, mandalı yeniden yuvasına oturtacaktır.</p>
+<p>Sonra iki dalı birbirine bağlar. Üzerine kendi gömleğini geçirir.</p>
+<p>Tyro’nun oğullarının tarlasında gördüğü gibi, içi saman dolu bir korkuluk yapar.</p>
+<p>Ayaklarını halata bağlar. Kollarını kayaya dayar.</p>
+<p>Biraz geriye gidip bakar.</p>
+<p>Korkuluğun bir omzu ötekinden düşüktür.</p>
+<p>Düzeltmek için elini uzatır.</p>
+<p>Sonra kendi omzuna bakar.</p>
+<p>Öyle bırakır.</p>
+<p>Danaos’un kızlarının boş yere taşıdıkları suyu çarkın kanatlarına verir.</p>
+<p>Sisifos kamayı çeker.</p>
+<p>Çark döner. Halat gerilir.</p>
+<p>Korkuluk kayayı ağır ağır yukarı sürer.</p>
+<p>Kapı açılır.</p>
+<p>Sisifos eşiği aşar.</p>
+<p>Ardında mandalın sesi duyulur.</p>
+<div class="myth-break" id="tr-13"><span>§</span><i></i><b>13</b><i></i><span>§</span></div>
+<p>Merope kapının önünde oturmaktadır.</p>
+<p>Kocasını görünce önce yüzüne, sonra çıplak omzuna bakar.</p>
+<p class="dialogue">“Gömleğin nerede?”</p>
+<p class="dialogue">“Birine verdim.”</p>
+<p class="dialogue">“Yakıştı mı?”</p>
+<p class="dialogue">“Bir omzu biraz düşük.”</p>
+<p class="dialogue">“Senin de öyle.”</p>
+<p>Kadın ayağa kalkar. Başparmağını kocasının omzunda, yıllardır kayanın oturduğu çukurda gezdirir.</p>
+<p class="dialogue">“Çok mu acıyor?”</p>
+<p>Sisifos başını Merope’nin omzuna koyar.</p>
+<p>Merope onu kendine çeker.</p>
+<p>Bir süre öyle kalırlar.</p>
+<p class="dialogue">“Çok,” der Sisifos.</p>
+<p>Merope’nin omzuna bir damla yaş düşer.</p>
+<p>Dağın içinden, çok uzaktan, kayanın yere çarpma sesi gelir.</p>
+<p>Merope kocasının yüzünü iki elinin arasına alır.</p>
+<p>Sisifos gözlerini kapatmıştır.</p>
+<p>Aşağıda mandal yuvasına oturur.</p>
+<p>Çark döner.</p>
+<p>Yukarıdan bakanlar, Sisifos’u bin yetmiş ikinci kez yokuşu çıkarken göreceklerdir.</p>
+<p class="dialogue">“Beni duyuyor musun?”</p>
+<p class="dialogue">“Duyuyorum.”</p>
+<p class="dialogue">“Beni tanıdın mı?”</p>
+<p>Sisifos gözlerini açar.</p>
+<p class="dialogue">“O gün bütün söylediklerinizi duymuştum.”</p>
+<p class="dialogue">“Neyi?”</p>
+<p class="dialogue">“Sofrada. Kız kardeşinle.”</p>
+<p>Bir süre Merope’nin yüzüne bakar.</p>
+<p class="dialogue">“Anlamıştım, Merope.”</p>
+<p>Merope güler.</p>
+<p>Bin yetmiş bir ömürdür işitmediği bir ses.</p>
+<p>Sisifos, akşama dek başından geçenleri anlatır.</p>
+<p>Merope en çok, kocasının gömleğini giyen adamı merak eder.</p>
+<p class="dialogue">“Bir gün eğilip de yüzüne bakmazlar mı?”</p>
+<p class="dialogue">“Baksalardı,” der Sisifos, “beni görürlerdi.”</p>
+<p>Merope bir süre düşünür.</p>
+<p>Eve vardıklarında aynasını alır. Bir bez parçasıyla gümüşü iyice parlatır.</p>
+<p>Gün kavuşurken altı kız kardeş gelir, yedinciyi almaya.</p>
+<div class="myth-break" id="tr-14"><span>§</span><i></i><b>14</b><i></i><span>§</span></div>
+<p>Sisifos alışkanlıkla ayağa kalkar.</p>
+<p>Korinthos’ta her akşam yaptığı gibi onu uğurlayacaktır.</p>
+<p>Merope elini tutar.</p>
+<p class="dialogue">“Nereye?”</p>
+<p class="dialogue">“Seni yolcu etmeye.”</p>
+<p class="dialogue">“Kal,” der Merope. “Ben de yerime birini buldum.”</p>
+<p>Sisifos göğe bakar.</p>
+<p>Altı yıldız yanmaktadır.</p>
+<p>Yedincisinin yerinde bir karanlık.</p>
+<p>Kız kardeşlerin en büyüğü avucunu açar. Merope’nin ona emanet ettiği şeyi göğün o karanlık yerine asar.</p>
+<p>Küçücük bir gümüş ayna.</p>
+<p>Sisifos, karısının her sabah saçlarını örerken onu seyrettiği aynayı tanır.</p>
+<p>Altı kız kardeş, kandillerini hep birlikte aynaya doğru çevirirler.</p>
+<p>Ve yedinci yıldız yanar.</p>
+<p>Ötekilerden daha sönüktür.</p>
+<p>Altı kandilden gümüşe vurup oradan yeryüzüne kadar gelebilen ışık o kadardır.</p>
+<p>Atlas o gece de yediye kadar sayar.</p>
+<p>Merope utancından yüzünü saklamış, derler.</p>
+<p>O akşam aşağıya bakmak kimsenin aklına gelmemiştir.</p>
+<p>O sırada Merope kocasının elinden tutmuş, bağların arasından denize doğru koşmaktadır.</p>
+<p class="dialogue">“Peki senin ışığın?” diye sorar Sisifos.</p>
+<p>Merope arkasına dönüp güler.</p>
+<p class="dialogue">“Onu da yanıma aldım.”</p>
+<div class="myth-break" id="tr-15"><span>§</span><i></i><b>15</b><i></i><span>§</span></div>
+<p>Denize bakan bir evde, incir ağacının dalları arasından göğün küçük bir parçasını görebildikleri bir oda seçerler.</p>
+<p>Sisifos, gün batınca Merope’yi uğurlamaya, tan ağarınca onu karşılamaya alışıktır.</p>
+<p>O akşam güneş batar. Merope yanındadır.</p>
+<p>Gece yarısı uyanır Sisifos. Elini uzatır.</p>
+<p>Merope oradadır.</p>
+<p>Sabah, karısını karşılamak üzere yatağından kalkacak olur.</p>
+<p>Uykusunun arasından bir ses gelir.</p>
+<p class="dialogue">“Nereye?”</p>
+<p class="dialogue">“Seni karşılamaya.”</p>
+<p>Merope gözlerini açmadan güler.</p>
+<p>Yıllar geçer.</p>
+<p>Korinthos’un surları yıkılır. Yenileri yapılır. Sisifos’un bir zamanlar eline bir kese altın saydığı çobanın soyundan gelenler artık o surları kimin yaptırdığını hatırlamazlar.</p>
+<p>Merope’yle Sisifos hâlâ incir ağacının pencereye uzanan dalı yüzünden kavga ederler.</p>
+<p>Sisifos, geceleri kepenge vurduğu için kesmek ister.</p>
+<p>Merope, dalı keserlerse sabahları yataktan çıkmadan nasıl incir yiyeceklerini sorar.</p>
+<p>Bir gece önce neye darıldıklarını sabahleyin hâlâ hatırlamak, Sisifos’un Merope’ye bile söylemediği bir sevinçtir.</p>
+<p>Bir sabah Merope’nin saçlarının arasında beyaz bir tel görür.</p>
+<p>Uzun uzun bakar.</p>
+<p class="dialogue">“Ne oldu?” diye sorar Merope.</p>
+<p>Sisifos cevap vermez.</p>
+<p>Biraz daha sokulur karısına.</p>
+<p class="dialogue">“Şarkımızı söylesene.”</p>
+<p>Merope başını kocasının göğsüne koyar.</p>
+<p class="song"><em>Yedi kandil yanar gökte,</em><br><em>Altısı yol gösterir.</em><br><em>Ya yedinci, ya yedinci?</em></p>
+<p>Güneş henüz dağın ardından çıkmamıştır.</p>
+<p>Merope’nin saçlarının arasından sızan ışık, yastığın üzerine incecik bir hilâl çizer.</p>
+<p>Sisifos avucunu telin altına tutar.</p>
+<p>Çocukluğunda geceleri yolunu kaybettiğinde başını kaldırıp aradığı yedinci yıldız, şimdi avucunun içindedir.</p>
+<p>Merope her zamanki yerde susar.</p>
+<p>Sisifos, saçlarının arasındaki beyaz tele bakar.</p>
+<p>Gözleri dolar.</p>
+<p class="song"><em>O da koynumda uyur.</em></p>
+<p>Bir zamanlar ölümden kurtulmak için tanrıları karşısına alan adam, sevdiği kadının saçındaki ilk beyazı öper.</p>
+<p>Şarkı biter.</p>
+<p class="dialogue">“Bir daha.”</p>
+</article></div>
+<section class="next-file"><div class="next-kicker">ÖNCEKİ SIZINTI</div><h2><a href="../#tr">← DOSYA 001 · MEDUSA</a></h2><p>Kayıp Metamorfoz</p></section>
+</section>
+<section class="language-panel" data-panel="en" lang="en" hidden>
+<header class="dossier-hero">
+<div class="hero-sigil" aria-hidden="true"><svg viewBox="0 0 300 300" fill="none" stroke="currentColor" stroke-width=".8" aria-hidden="true">
+<circle cx="150" cy="150" r="132" opacity=".34"/><circle cx="150" cy="150" r="126" opacity=".66"/><circle cx="150" cy="150" r="120" stroke-dasharray=".55 4.15" stroke-width="2" opacity=".5"/>
+<path d="M150 10v26m0 228v26M10 150h26m228 0h26" opacity=".55"/>
+<path d="M50 215L214 143l36 72M64 223l144-64 28 64M81 230l119-52 17 41M98 236l96-41 10 20M120 240l68-29" opacity=".65"/>
+<path d="M50 215L214 143l36 72" stroke-width="1.7"/>
+<circle cx="142" cy="135" r="36.72" stroke-width="1.5"/>
+<path d="M132 100a35 35 0 0 1 34 61 36 36 0 0 1-50-1c38 20 79-33 16-60Z" fill="currentColor" opacity=".22"/>
+<path d="M114 136a28 28 0 0 1 25-28M120 136a22 22 0 0 1 15-21" opacity=".66"/>
+<path transform="translate(61 134) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(80 96) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(110 69) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(150 58) scale(1.2)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(190 69) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(220 96) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(239 134) scale(0.63)" opacity="0.48" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/>
+</svg></div>
+<div class="hero-copy"><div class="eyebrow">FILE 002 · LEAKED MYTH</div><h1>SISYPHUS</h1>
+<p class="subtitle">Once More</p><p class="manifesto">Many have seen the stone fall. Who has seen Sisyphus come down after it?</p>
+<div class="hero-meta"><span>MYTH–002</span><span>∙</span><span>4327 words</span><span>∙</span><span>15 fragments</span></div></div></header>
+<div class="reading-grid"><aside class="dossier-rail">
+<div class="rail-card">
+<div class="rail-label">ARCHIVE</div><div class="rail-value">MYTH–002</div>
+<div class="rail-label">STATUS</div><div class="rail-value status">LEAKED</div>
+<div class="rail-label">SUBJECT</div><div class="rail-value">SISYPHUS</div>
+<div class="rail-label">THREAD</div><div class="rail-value">MEROPE / THANATOS / ORPHEUS</div>
+<div class="rail-label">READ</div><div class="rail-value">≈ 22 min</div>
+</div>
+<div class="evidence-card"><span>SURVIVING TRACE</span><blockquote>“Which of his deaths do you mean?”</blockquote><small>MEROPE · § 01 §</small></div></aside>
+<article class="story">
+<p>They say Orpheus went down to the house of Hades to bring back his wife, dead of a serpent’s bite.</p>
+<p>That the gods granted him Eurydice and bade him never look behind him until he reached the upper air…</p>
+<p>And that a few steps short of daylight, Orpheus turned.</p>
+<p>Everyone knows how he lost Eurydice a second time.</p>
+<p>Few know that on that very day he restored another woman’s husband to her.</p>
+<div class="myth-break" id="en-01"><span>§</span><i></i><b>01</b><i></i><span>§</span></div>
+<p>As Orpheus sits mending a broken string at the head of the road that leads below, a woman comes and sits beside him.</p>
+<p class="dialogue">“Whom will you play for down there?”</p>
+<p class="dialogue">“Hades.”</p>
+<p class="dialogue">“Do you play well?”</p>
+<p>Orpheus looks up.</p>
+<p>No one in all his life has ever asked him whether he plays well.</p>
+<p class="dialogue">“On whose behalf do you ask?”</p>
+<p class="dialogue">“My husband’s.”</p>
+<p class="dialogue">“Has he been dead long?”</p>
+<p>The woman considers.</p>
+<p class="dialogue">“Which of his deaths do you mean?”</p>
+<p>Orpheus lets go of the string.</p>
+<p class="dialogue">“Will you play this song there too?” she asks.</p>
+<p class="song"><em>Seven lamps burn in the heavens,</em><br><em>Six to show the way.</em><br><em>And the seventh, and the seventh?</em></p>
+<p>Orpheus waits.</p>
+<p>The woman falls silent.</p>
+<p>He ties the string. One by one he plays the three lines. As he strikes the first note of the fourth, she lays her hand across the strings.</p>
+<p class="dialogue">“Only that far.”</p>
+<p class="dialogue">“The song isn’t over.”</p>
+<p class="dialogue">“I know.”</p>
+<p class="dialogue">“Who will sing the rest?”</p>
+<p class="dialogue">“My husband.”</p>
+<div class="myth-break" id="en-02"><span>§</span><i></i><b>02</b><i></i><span>§</span></div>
+<p>Her name is Merope.</p>
+<p>One of the seven daughters of Atlas, who bears the vault of heaven on his shoulders.</p>
+<p>Her six sisters love gods. Merope alone marries a mortal. That, they say, is why her star shines less brightly than the others.</p>
+<p>She was ashamed, apparently.</p>
+<p>Whoever said that never saw Merope and Sisyphus at the same table.</p>
+<p>He need only take a sip of water and Merope smiles.</p>
+<p>When someone tells a story, she listens to the speaker and watches Sisyphus.</p>
+<p>One evening a sister can bear it no longer.</p>
+<p class="dialogue">“At least look away when the man looks at you.”</p>
+<p class="dialogue">“Why?”</p>
+<p class="dialogue">“He’ll know.”</p>
+<p>Merope’s face falls.</p>
+<p class="dialogue">“Doesn’t he know yet?”</p>
+<p>It is true that Merope married a mortal.</p>
+<p>As for the belief that Sisyphus remained one…</p>
+<p>The last to give it up was Sisyphus himself.</p>
+<div class="myth-break" id="en-03"><span>§</span><i></i><b>03</b><i></i><span>§</span></div>
+<p>In those days Sisyphus is king of Corinth, rich in horses.</p>
+<p>When the city walls are finished he pays the builders their due. Then he sends for one more purse of gold.</p>
+<p class="dialogue">“This for the first man to enter the city tonight without showing his face to the guard.”</p>
+<p>In the morning a shepherd claims the purse.</p>
+<p>He leads the king to a drain at the foot of the wall. He prises one stone loose. First his staff goes through, then the shepherd.</p>
+<p>Sisyphus has the breach sealed. At dusk he sets out another purse in the square.</p>
+<p>That night two brothers persuade the guards to open the gates. They are taking their father’s body to the family tomb. The guards know both sons. They cannot bring themselves to lift the cloth from the dead man’s face.</p>
+<p>In the morning three men come to claim the gold.</p>
+<p>Their father wants his share.</p>
+<p>In time there comes a night when no one touches the purse.</p>
+<p>Then another.</p>
+<p>On the third morning, as Sisyphus reaches for the gold, a stranger lays a hand upon it.</p>
+<p class="dialogue">“How did you get in?” asks the king.</p>
+<p class="dialogue">“I was here all along.”</p>
+<p>In the morning sun the man casts no shadow.</p>
+<p>Sisyphus bows his head.</p>
+<p>Hades weighs the purse in his palm.</p>
+<p class="dialogue">“I too have a gate.”</p>
+<div class="myth-break" id="en-04"><span>§</span><i></i><b>04</b><i></i><span>§</span></div>
+<p>To find their way back to daylight, the dead think of things that would never occur to the gods.</p>
+<p>Hades tells of a woman who died between kneading her dough and putting the loaves in the oven. Her daughter was to be married the next day. She pleaded that the dough would rise over the rim of the trough and won a night’s leave.</p>
+<p class="dialogue">“Didn’t she come back?”</p>
+<p class="dialogue">“She did. The trough was too heavy. She asked for her husband.”</p>
+<p class="dialogue">“Did you let him go?”</p>
+<p class="dialogue">“At first, only him. Then who was to turn the young goats on the spits, who was to lay the tables…”</p>
+<p>Sisyphus laughs.</p>
+<p class="dialogue">“How many went to the wedding?”</p>
+<p class="dialogue">“Everyone in the village who had died that year.”</p>
+<p>Hades asks Sisyphus to keep his gate.</p>
+<p class="dialogue">“Name your price.”</p>
+<p class="dialogue">“I want to live as long as my wife.”</p>
+<p class="dialogue">“Your wife is immortal.”</p>
+<p class="dialogue">“I know.”</p>
+<p>Hades hands the purse back to the king.</p>
+<p class="dialogue">“You cannot earn so long a life guarding my gate from without.”</p>
+<p>Sisyphus thinks of the hole where the shepherd put his staff.</p>
+<p class="dialogue">“Then put me inside.”</p>
+<p>And so, that morning, they strike their bargain.</p>
+<p>Sisyphus will enter as one of the dead and seek out every passage to the living. Hades will seal each breach he finds.</p>
+<p class="dialogue">“And if I get through before you do?”</p>
+<p class="dialogue">“The day you cross the threshold on your own two feet, you are free. No god may ever summon you back.”</p>
+<p>Hades has one condition.</p>
+<p>Within those gates Sisyphus must be as helpless as any dead man. He must forget the secret of the gate, his immortality, the very promise they made that morning.</p>
+<p class="dialogue">“My wife too?”</p>
+<p class="dialogue">“Remember her and you will call out to her.”</p>
+<p class="dialogue">“She’ll come.”</p>
+<p class="dialogue">“I know. So no immortal may carry you out. None may tell you who you are, where you are or how to get out. Nor may they send another to tell you.”</p>
+<p>Sisyphus holds out his hand.</p>
+<p>Hades takes it.</p>
+<p>Thus immortality is bestowed on Sisyphus.</p>
+<p>He has one night before he forgets it.</p>
+<div class="myth-break" id="en-05"><span>§</span><i></i><b>05</b><i></i><span>§</span></div>
+<p>Sisyphus takes the stone steps of Corinth two at a time. He imagines Merope beside herself with joy at the news.</p>
+<p>Merope spreads the shirt her husband will wear tomorrow across her knees. She sews a patch inside the worn shoulder.</p>
+<p class="dialogue">“When will you be back?”</p>
+<p class="dialogue">“When I get through the gate.”</p>
+<p class="dialogue">“I heard that.”</p>
+<p>She picks at a knot with the point of her needle.</p>
+<p class="dialogue">“When?”</p>
+<p>Sisyphus sits beside her.</p>
+<p class="dialogue">“Do you know how afraid I’ve been of dying an old man in your arms?”</p>
+<p class="dialogue">“And I pray that when the day comes I shall be strong enough to hold you.”</p>
+<p>Every word he had prepared on the way home deserts him.</p>
+<p class="dialogue">“We shall be apart a little while,” he says at last. “Then we shall be together always.”</p>
+<p>Merope bites through the thread.</p>
+<p class="dialogue">“Come back soon, then. You’re eating into our time.”</p>
+<p>At sundown her sisters come for her.</p>
+<p>Each evening the daughters of Atlas light the seven lamps of heaven. Each unbinds her light from her hair, hangs it in its place and keeps watch beside it until dawn. When Atlas sees all seven lights together he knows his daughters are at their posts.</p>
+<p>At daybreak Merope winds her light back into her hair and comes home to her husband.</p>
+<p>When all Corinth wakes, the shutters close in the king’s house.</p>
+<p>Sisyphus loves that hour.</p>
+<p>Merope keeps a little silver mirror on her knees as she braids her hair. A slight tilt and she can see her husband. Sisyphus looks in the mirror to see if she is still watching him.</p>
+<p>Then she lays her head on his breast and sings a song left over from the night. Most mornings Merope falls asleep at the end of the third line. The last is left to Sisyphus.</p>
+<p>On the morning they must part, she begins as always.</p>
+<p class="song"><em>Seven lamps burn in the heavens,</em><br><em>Six to show the way.</em><br><em>And the seventh, and the seventh?</em></p>
+<p>She is wide awake. Still she falls silent.</p>
+<p>Sisyphus bends close. Looking into his wife’s open eyes, he finishes the song.</p>
+<p class="song"><em>She watches for my return.</em></p>
+<div class="myth-break" id="en-06"><span>§</span><i></i><b>06</b><i></i><span>§</span></div>
+<p>Hades touches the brow of Sisyphus, who still holds his wife’s hand.</p>
+<p>Sisyphus looks down at his hand. Gently his fingers open.</p>
+<p>He steps aside for the woman weeping at the gate.</p>
+<p class="dialogue">“After you.”</p>
+<p>Merope stands quite still.</p>
+<p>The gate closes.</p>
+<p>In his first lifetime Sisyphus never finds that gate again.</p>
+<p>In the second he finds it. By the time he reaches the threshold he has no life left to walk another step.</p>
+<p>In the third he is younger. He cannot put the three-headed dog to sleep.</p>
+<p>The next time he lulls two heads to sleep. The third opens its eyes as if it had been waiting for the other two to doze off.</p>
+<p>So pass many lives. At the end of each Hades touches his brow. Everything he has lived through slips away.</p>
+<p>One morning Sisyphus stays in bed.</p>
+<p>Hades sits beside him.</p>
+<p class="dialogue">“What is it?”</p>
+<p class="dialogue">“I’m tired.”</p>
+<p class="dialogue">“You only began today.”</p>
+<p>Sisyphus closes his eyes.</p>
+<p class="dialogue">“It doesn’t feel that way.”</p>
+<p class="dialogue">“What will you do, then?”</p>
+<p class="dialogue">“Stop…”</p>
+<p>The gods take long counsel that day.</p>
+<p>One asks how long a man will persist in a task at which he has never once succeeded.</p>
+<p>Another says that if he had done it once, he would go on trying to his dying day.</p>
+<p>That night they give Sisyphus two victories.</p>
+<p>In one he puts Thanatos in chains.</p>
+<p>In the other he deceives Hades.</p>
+<p>These are the two tales we heard from the lips of Sisyphus himself.</p>
+<p>He remembers both.</p>
+<p>He lived through neither.</p>
+<div class="myth-break" id="en-07"><span>§</span><i></i><b>07</b><i></i><span>§</span></div>
+<p>The next morning the man who remembers binding Death with his own chains wonders whether a gate might yield to its own hinges.</p>
+<p>On the side of the living Merope presses her ear to the threshold. She hears hammer blows within.</p>
+<p class="dialogue">“What is he doing?” she asks the guard.</p>
+<p class="dialogue">“He’s taken the doors off. He’s hanging them the other way round. Says the inside will be outside.”</p>
+<p>The hammering stops.</p>
+<p>Merope steps back a pace. She would hate to be standing in her husband’s way when he comes out.</p>
+<p>That morning, for a very little while, the inside of the kingdom of the dead changes places with the outside.</p>
+<p>Before Sisyphus can cross the threshold, Hades has the doors put back.</p>
+<p>A tuft of grass stirs at Merope’s feet.</p>
+<p>Presently she hears the sound again, under the earth.</p>
+<p>This time Sisyphus is digging beneath the sill.</p>
+<div class="myth-break" id="en-08"><span>§</span><i></i><b>08</b><i></i><span>§</span></div>
+<p>There comes a day when the gods can no longer keep up with Sisyphus.</p>
+<p>They teach the gates never to open twice in the same place. The roads, to vanish without a trace. The rivers, to change their course just as a man is about to gain the farther bank.</p>
+<p>They raise a mountain underground and lay a great stone at its foot.</p>
+<p>Henceforth, to see how far Sisyphus has come in any lifetime, the gods need only glance at the mountain.</p>
+<p>They see a man with his shoulder to a stone, climbing the slope step by step.</p>
+<p>Sisyphus sees neither stone nor mountain.</p>
+<p>He is born in a house. A woman gives him her breast. He walks, falls in love, grows old.</p>
+<p>As his life runs out, the stone reaches the summit and rolls all the way down.</p>
+<p>If Sisyphus is still within the bounds of the mountain when the stone strikes the ground, the stone now wipes away what the hand of Hades used to erase.</p>
+<p>Two victories remain.</p>
+<p>And whatever has sunk into his soul.</p>
+<p>The first time Sisyphus takes up an oar, he knows how to dip the blade. The first time he holds a child, he knows just where to cradle its head.</p>
+<p>At first, whenever the stone comes to rest, the gods lean down to look.</p>
+<p>Once, halfway up the slope, it lies still for three days and three nights.</p>
+<p>The little son of Sisyphus is ill.</p>
+<p>His father has laid an ear against the boy’s chest and is counting his breaths.</p>
+<p>On the fourth day the child opens his eyes. He seizes his father by the beard and tugs.</p>
+<p>High above them one god calls to another.</p>
+<p class="dialogue">“It’s moving.”</p>
+<div class="myth-break" id="en-09"><span>§</span><i></i><b>09</b><i></i><span>§</span></div>
+<p>In one life Sisyphus builds ships.</p>
+<p>In another he builds watermills.</p>
+<p>In one he loves a man of great beauty. In old age he can no longer recall the man’s face, but he remembers the absurd little sound he made trying to whistle through the gap between his two front teeth.</p>
+<p>In one he means to kill his brother Salmoneus.</p>
+<p>Apollo tells him that if he has two sons by Tyro, daughter of Salmoneus, the boys will avenge their father.</p>
+<p>Tyro bears Sisyphus two sons.</p>
+<p>When she learns what they were brought into the world to do, she entrusts them to a farmer and his wife.</p>
+<p>Then she tells everyone she has killed her sons.</p>
+<p>Years later Sisyphus finds Tyro at the edge of a field, watching two young men reap the grain.</p>
+<p class="dialogue">“Which is the elder?”</p>
+<p>Tyro starts.</p>
+<p>Sisyphus sits down beside her.</p>
+<p>For a long while neither speaks.</p>
+<p>Before them stands a scarecrow stuffed with straw to keep the birds from the grain. A sparrow alights on its arm.</p>
+<p class="dialogue">“The one on the left,” Tyro says at last.</p>
+<p class="dialogue">“I’m glad you never told me,” says Sisyphus.</p>
+<p class="dialogue">“Told you what?”</p>
+<p class="dialogue">“That they lived. Had I found them then, I would have put a sword in each boy’s hand.”</p>
+<p>One of the young men lays down his sickle. He picks up the pitcher they brought with them and comes their way.</p>
+<p class="dialogue">“Do they know who I am?” asks Sisyphus.</p>
+<p class="dialogue">“No.”</p>
+<p class="dialogue">“And who you are?”</p>
+<p>Before Tyro can answer, the young man is upon them.</p>
+<p>He offers the pitcher to Tyro first.</p>
+<p>As she drinks, a woman calls from the far end of the field.</p>
+<p>He turns.</p>
+<p class="dialogue">“Coming, Mother!”</p>
+<p>Tyro keeps the pitcher raised before her face.</p>
+<p>Sisyphus waits until his son has gone.</p>
+<p>Then he lays a hand on Tyro’s shoulder.</p>
+<p>Seen from above, the stone has cleared a small rise.</p>
+<div class="myth-break" id="en-10"><span>§</span><i></i><b>10</b><i></i><span>§</span></div>
+<p>The gods could have seen it all.</p>
+<p>They had only to lean down and look.</p>
+<p>In time it was enough for them to know where the stone was.</p>
+<p>At the foot of the mountain, where Hades once sat, only a voice remains.</p>
+<p><em>Once more.</em></p>
+<p><em>Nearly there.</em></p>
+<p><em>This time the wind is at your back.</em></p>
+<p><em>Look, the water has receded.</em></p>
+<p><em>You’ve done it before.</em></p>
+<p>Each time Sisyphus turns to look.</p>
+<p>The water has indeed receded.</p>
+<p>And the wind is at his back.</p>
+<p>How can a man who has succeeded twice turn away the third time when he sees the waters ebb?</p>
+<p>He must try.</p>
+<p>One day at the table of the gods someone at last remembers the name Merope has been waiting to hear.</p>
+<p class="dialogue">“What is Sisyphus doing?”</p>
+<p>The god at the end of the table nearest the mountain turns his head.</p>
+<p class="dialogue">“Still going.”</p>
+<p>They go on eating.</p>
+<p>That night, keeping watch beside her lamp, Merope looks down at the mountain.</p>
+<p>In the time it has taken the stone to move two fingers’ breadth, her husband’s hair has gone white.</p>
+<p>At dawn a sister tells her that a bard is going down alive to the house of Hades to bring back his wife.</p>
+<p>His name is Orpheus.</p>
+<p>Merope knows the oath her husband swore to Hades. She cannot tell Sisyphus who he is, nor send the bard to show him the way.</p>
+<p>But a question?</p>
+<p>A question Sisyphus used to answer every morning at dawn…</p>
+<p>She sets out without even stopping to bind her hair.</p>
+<p>She finds Orpheus at the head of the road that leads below, mending a broken string on his lyre.</p>
+<div class="myth-break" id="en-11"><span>§</span><i></i><b>11</b><i></i><span>§</span></div>
+<p>As Orpheus stands before Hades pleading for the years Eurydice was denied, Sisyphus has come to the end of his thousand and seventy-first life.</p>
+<p>He sits at table among his sons and his grandchildren. The little girl asleep on his knees has her braid caught under his arm.</p>
+<p>From the courtyard comes the sound of a lyre.</p>
+<p class="dialogue">“Can’t you hear it?”</p>
+<p class="dialogue">“Hear what, Father?”</p>
+<p>Into his song Orpheus weaves the three lines he learned that morning.</p>
+<p class="song"><em>Seven lamps burn in the heavens,</em><br><em>Six to show the way.</em><br><em>And the seventh, and the seventh?</em></p>
+<p>He falls silent.</p>
+<p>Hades looks at Orpheus.</p>
+<p>Persephone looks at Hades.</p>
+<p>On the mountainside an old man sings the last line.</p>
+<p class="song"><em>She watches for my return.</em></p>
+<p>Someone at the table laughs.</p>
+<p class="dialogue">“Who does, Father?”</p>
+<p>Sisyphus opens his mouth.</p>
+<p>Another table rises before his eyes.</p>
+<p>Across from him sits a girl who smiles whenever he takes a sip of water.</p>
+<p>Her sister leans over and whispers in her ear.</p>
+<p class="dialogue">“Doesn’t he know yet?”</p>
+<p>He remembers hearing every word that day. Playing the fool so the girl would look at him a little longer…</p>
+<p>He remembers the woman who used to fall asleep against his breast at dawn.</p>
+<p>How on that last morning she fell silent at the third line, wide awake…</p>
+<p>Her teeth breaking the thread…</p>
+<p>He puts a hand to his shoulder.</p>
+<p>There beneath his fingers are Merope’s stitches.</p>
+<p>Sisyphus makes to rise.</p>
+<p>First he eases the braid from beneath his arm without waking the little girl.</p>
+<p>The table is gone.</p>
+<p>The courtyard is gone.</p>
+<p>The old man finds himself on a mountainside, both hands pressed against a great stone.</p>
+<p>At that moment the wheel of Ixion stands still. Tantalus no longer stoops to drink. The daughters of Danaus set down their pitchers.</p>
+<p>And Sisyphus sits down upon his burden.</p>
+<p>Sitting there, he remembers the names of thousands.</p>
+<p>The face of the man who could not whistle…</p>
+<p>Which of Tyro’s sons was the elder…</p>
+<p>How many breaths his little boy drew in a single night…</p>
+<p>How he stood aside like a stranger for his weeping wife at the gate…</p>
+<p>Then, for some reason, he thinks of the chain he fastened round the wrists of Thanatos.</p>
+<p>He sees his hands holding the chain, his shoulders, his bowed head.</p>
+<p>He sees his scarlet cloak flying in the wind as he steps into daylight, having deceived Hades.</p>
+<p>In both his triumphs Sisyphus sees his own face.</p>
+<p class="dialogue">“Over what still pool did I bend that day to see my face?”</p>
+<p>In neither memory is there water or a mirror.</p>
+<p>A voice comes from the foot of the mountain.</p>
+<p><em>You’ve done it before.</em></p>
+<p>Sisyphus looks down.</p>
+<p>No one.</p>
+<p>For a thousand and seventy-one lifetimes he has forgotten all he ever lived through and taken heart from the only two things he never did.</p>
+<p>Now he remembers the walls of Corinth, a purse of gold and the length of days he asked of Hades.</p>
+<p>Hades has kept his word.</p>
+<p>Sisyphus will live as long as his wife.</p>
+<p>For the first time he understands how long he might remain on this mountain.</p>
+<div class="myth-break" id="en-12"><span>§</span><i></i><b>12</b><i></i><span>§</span></div>
+<p>As the last string of the lyre falls silent the stone slips back.</p>
+<p>Sisyphus sets his shoulder to it and pushes.</p>
+<p>A blade of light appears a little way ahead.</p>
+<p>He takes his hands away.</p>
+<p>The light goes out.</p>
+<p>He pushes again.</p>
+<p>The gate opens a crack.</p>
+<p>At last Sisyphus understands whom Hades has set to guard the gate of the dead.</p>
+<p>While the stone climbs, the gate opens. When it stops, the gate shuts.</p>
+<p>A man’s height remains to the summit.</p>
+<p>With one hand braced against his burden and the other reaching for the gate, he hears the voice below.</p>
+<p><em>Nearly there.</em></p>
+<p class="dialogue">“I know,” Sisyphus is about to say.</p>
+<p>Then he knows the voice.</p>
+<p>It belongs to Hades.</p>
+<p class="dialogue">“Are you here?”</p>
+<p><em>Nearly there.</em></p>
+<p class="dialogue">“Hades?”</p>
+<p><em>Nearly there.</em></p>
+<p>The god has long since gone. His voice is still at its post.</p>
+<p>Sisyphus lowers the hand he had stretched towards the gate.</p>
+<p class="dialogue">“Well, if you can leave your voice in your stead…”</p>
+<p>He breaks off.</p>
+<p>Across the slope the wheel of Ixion begins to turn again.</p>
+<p>Sisyphus watches it.</p>
+<p>Then he watches the women forever carrying water to fill a leaky jar.</p>
+<p class="dialogue">“Where does all that water go?”</p>
+<p>One of the women points to the bottom of the jar.</p>
+<p class="dialogue">“To waste.”</p>
+<p>Sisyphus bends down to look.</p>
+<p class="dialogue">“A pity,” he says.</p>
+<p>With the hands that once built ships he twists a rope. With the hands that built mills he carves a wheel.</p>
+<p>He wedges the stone in place. He passes the rope round it, runs the end over a pulley above and winds it round the shaft of the wheel.</p>
+<p>To the shaft he fits a catch. At the summit the catch will spring free and the rope will run loose. When the stone reaches the foot, the pull of the line will snap the catch back into place.</p>
+<p>Then he lashes two branches together. He draws his shirt over them.</p>
+<p>He makes a scarecrow stuffed with straw like the one he saw in the field of Tyro’s sons.</p>
+<p>He ties its feet to the rope and sets its arms against the stone.</p>
+<p>He takes a few steps back.</p>
+<p>One shoulder hangs lower than the other.</p>
+<p>He reaches out to straighten it.</p>
+<p>Then he looks at his own shoulder.</p>
+<p>He leaves it as it is.</p>
+<p>He channels the water the daughters of Danaus carry in vain onto the blades of the wheel.</p>
+<p>Sisyphus pulls out the wedge.</p>
+<p>The wheel turns. The rope draws taut.</p>
+<p>Slowly the scarecrow drives the stone uphill.</p>
+<p>The gate opens.</p>
+<p>Sisyphus crosses the threshold.</p>
+<p>Behind him he hears the click of the catch.</p>
+<div class="myth-break" id="en-13"><span>§</span><i></i><b>13</b><i></i><span>§</span></div>
+<p>Merope sits before the gate.</p>
+<p>At the sight of her husband she looks first at his face, then at his bare shoulder.</p>
+<p class="dialogue">“Where is your shirt?”</p>
+<p class="dialogue">“I gave it to someone.”</p>
+<p class="dialogue">“Does it suit him?”</p>
+<p class="dialogue">“One shoulder hangs a little low.”</p>
+<p class="dialogue">“So does yours.”</p>
+<p>She rises. Her thumb follows the hollow in his shoulder where the stone has rested all these years.</p>
+<p class="dialogue">“Does it hurt much?”</p>
+<p>Sisyphus lays his head on Merope’s shoulder.</p>
+<p>She draws him close.</p>
+<p>For a while they stand there.</p>
+<p class="dialogue">“Very much,” says Sisyphus.</p>
+<p>A single tear falls on Merope’s shoulder.</p>
+<p>From deep inside the mountain, far away, comes the sound of the stone striking the ground.</p>
+<p>Merope takes his face in both hands.</p>
+<p>His eyes are closed.</p>
+<p>Below, the catch slips into place.</p>
+<p>The wheel turns.</p>
+<p>Anyone looking down will see Sisyphus climbing the hill for the thousand and seventy-second time.</p>
+<p class="dialogue">“Can you hear me?”</p>
+<p class="dialogue">“Yes.”</p>
+<p class="dialogue">“Do you know me?”</p>
+<p>Sisyphus opens his eyes.</p>
+<p class="dialogue">“I heard every word you said that day.”</p>
+<p class="dialogue">“What day?”</p>
+<p class="dialogue">“At the table. You and your sister.”</p>
+<p>For a while he gazes at her.</p>
+<p class="dialogue">“I knew, Merope.”</p>
+<p>Merope laughs.</p>
+<p>A sound he has not heard for a thousand and seventy-one lifetimes.</p>
+<p>Until sunset Sisyphus tells her all that befell him.</p>
+<p>Most of all Merope wants to know about the man wearing her husband’s shirt.</p>
+<p class="dialogue">“Won’t they lean down one day and look at his face?”</p>
+<p class="dialogue">“Had they ever looked,” says Sisyphus, “they would have seen me.”</p>
+<p>Merope thinks for a while.</p>
+<p>When they reach home she takes her mirror and buffs the silver with a scrap of cloth.</p>
+<p>At sundown six sisters come to fetch the seventh.</p>
+<div class="myth-break" id="en-14"><span>§</span><i></i><b>14</b><i></i><span>§</span></div>
+<p>Out of habit Sisyphus rises.</p>
+<p>He will see her off as he did every evening in Corinth.</p>
+<p>Merope takes his hand.</p>
+<p class="dialogue">“Where are you going?”</p>
+<p class="dialogue">“To see you off.”</p>
+<p class="dialogue">“Stay,” says Merope. “I too have found someone to take my place.”</p>
+<p>Sisyphus looks up.</p>
+<p>Six stars are burning.</p>
+<p>Where the seventh ought to be, darkness.</p>
+<p>The eldest sister opens her hand. In that dark place in the heavens she hangs what Merope entrusted to her.</p>
+<p>A little silver mirror.</p>
+<p>Sisyphus knows the mirror in which his wife used to watch him each morning as she braided her hair.</p>
+<p>Together the six sisters turn their lamps towards the silver.</p>
+<p>And the seventh star kindles.</p>
+<p>It is fainter than the others.</p>
+<p>Only so much light from the six lamps can strike the silver and make its way down to earth.</p>
+<p>That night too, Atlas counts to seven.</p>
+<p>Merope hid her face in shame, they say.</p>
+<p>It occurred to no one to look down that evening.</p>
+<p>Just then Merope is running through the vineyards towards the sea, her husband by the hand.</p>
+<p class="dialogue">“And your light?” Sisyphus calls.</p>
+<p>Merope looks back and laughs.</p>
+<p class="dialogue">“I brought it with me.”</p>
+<div class="myth-break" id="en-15"><span>§</span><i></i><b>15</b><i></i><span>§</span></div>
+<p>In a house facing the sea they choose a room where a patch of sky shows through the branches of a fig tree.</p>
+<p>Sisyphus is used to seeing Merope off at sunset and welcoming her home at dawn.</p>
+<p>That evening the sun sets. Merope is beside him.</p>
+<p>At midnight Sisyphus wakes and reaches out.</p>
+<p>She is there.</p>
+<p>In the morning he starts to get out of bed to welcome his wife home.</p>
+<p>A sleepy voice.</p>
+<p class="dialogue">“Where are you going?”</p>
+<p class="dialogue">“To meet you.”</p>
+<p>Merope laughs without opening her eyes.</p>
+<p>Years pass.</p>
+<p>The walls of Corinth fall. Others rise in their place. The descendants of the shepherd into whose hands Sisyphus once counted out a purse of gold no longer remember who had those walls built.</p>
+<p>Merope and Sisyphus still quarrel over the branch of the fig tree that reaches in at their window.</p>
+<p>He wants to cut it off because it taps against the shutter at night.</p>
+<p>How, asks Merope, will they eat figs in the morning without getting out of bed?</p>
+<p>To wake and still remember what they quarrelled about the night before is a joy Sisyphus has never confessed even to Merope.</p>
+<p>One morning he sees a single white hair among her locks.</p>
+<p>He looks at it for a long time.</p>
+<p class="dialogue">“What is it?” asks Merope.</p>
+<p>Sisyphus makes no answer.</p>
+<p>He draws a little closer.</p>
+<p class="dialogue">“Sing our song.”</p>
+<p>Merope lays her head against his breast.</p>
+<p class="song"><em>Seven lamps burn in the heavens,</em><br><em>Six to show the way.</em><br><em>And the seventh, and the seventh?</em></p>
+<p>The sun has yet to clear the mountain.</p>
+<p>Light stealing through Merope’s hair traces a slender crescent on the pillow.</p>
+<p>Sisyphus cups his palm beneath the strand.</p>
+<p>The seventh star he used to look for when he lost his way at night as a boy now lies in the palm of his hand.</p>
+<p>Merope falls silent in the accustomed place.</p>
+<p>Sisyphus looks at the white strand in her hair.</p>
+<p>His eyes fill with tears.</p>
+<p class="song"><em>She sleeps against my heart.</em></p>
+<p>The man who once defied the gods to escape death kisses the first white strand in his beloved’s hair.</p>
+<p>The song ends.</p>
+<p class="dialogue">“Once more.”</p>
+</article></div>
+<section class="next-file"><div class="next-kicker">PREVIOUS LEAK</div><h2><a href="../#en">← FILE 001 · MEDUSA</a></h2><p>The Lost Metamorphosis</p></section>
+</section>
+<section class="language-panel" data-panel="la" lang="la" hidden>
+<header class="dossier-hero">
+<div class="hero-sigil" aria-hidden="true"><svg viewBox="0 0 300 300" fill="none" stroke="currentColor" stroke-width=".8" aria-hidden="true">
+<circle cx="150" cy="150" r="132" opacity=".34"/><circle cx="150" cy="150" r="126" opacity=".66"/><circle cx="150" cy="150" r="120" stroke-dasharray=".55 4.15" stroke-width="2" opacity=".5"/>
+<path d="M150 10v26m0 228v26M10 150h26m228 0h26" opacity=".55"/>
+<path d="M50 215L214 143l36 72M64 223l144-64 28 64M81 230l119-52 17 41M98 236l96-41 10 20M120 240l68-29" opacity=".65"/>
+<path d="M50 215L214 143l36 72" stroke-width="1.7"/>
+<circle cx="142" cy="135" r="36.72" stroke-width="1.5"/>
+<path d="M132 100a35 35 0 0 1 34 61 36 36 0 0 1-50-1c38 20 79-33 16-60Z" fill="currentColor" opacity=".22"/>
+<path d="M114 136a28 28 0 0 1 25-28M120 136a22 22 0 0 1 15-21" opacity=".66"/>
+<path transform="translate(61 134) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(80 96) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(110 69) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(150 58) scale(1.2)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(190 69) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(220 96) scale(0.82)" opacity="1" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/><path transform="translate(239 134) scale(0.63)" opacity="0.48" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="currentColor"/>
+</svg></div>
+<div class="hero-copy"><div class="eyebrow">ARCHIVUM 002 · FABULA REVELATA</div><h1>SISYPHUS</h1>
+<p class="subtitle">Iterum</p><p class="manifesto">Multi saxum cadere viderunt. Quis Sisyphum post saxum descendere vidit?</p>
+<div class="hero-meta"><span>MYTH–002</span><span>∙</span><span>3065 verba</span><span>∙</span><span>15 fragmenta</span></div></div></header>
+<div class="reading-grid"><aside class="dossier-rail">
+<div class="rail-card">
+<div class="rail-label">ARCHIVUM</div><div class="rail-value">MYTH–002</div>
+<div class="rail-label">STATUS</div><div class="rail-value status">REVELATA</div>
+<div class="rail-label">SUBIECTUM</div><div class="rail-value">SISYPHUS</div>
+<div class="rail-label">FILUM</div><div class="rail-value">MEROPE / THANATOS / ORPHEUS</div>
+<div class="rail-label">LECTIO</div><div class="rail-value">≈ 15 min</div>
+</div>
+<div class="evidence-card"><span>VESTIGIUM</span><blockquote>“De quota eius morte quaeris?”</blockquote><small>MEROPE · § 01 §</small></div></aside>
+<article class="story">
+<p>Orphea ferunt ad inferos descendisse, ut uxorem serpentis morsu peremptam reduceret.</p>
+<p>Deos ei Eurydicen concessisse iussisseque ne respiceret, donec ad superos pervenisset…</p>
+<p>Orphea autem, cum pauci ad lucem passus superessent, respexisse.</p>
+<p>Quo modo Eurydicen iterum amiserit, omnes sciunt.</p>
+<p>Quam paucis notum est eum eodem die alteri mulieri maritum reddidisse.</p>
+<div class="myth-break" id="la-01"><span>§</span><i></i><b>01</b><i></i><span>§</span></div>
+<p>Initio viae qua ad inferos descenditur, dum Orpheus ruptam lyrae chordam religat, mulier advenit et iuxta eum consedit.</p>
+<p class="dialogue">“Cui illic canes?”</p>
+<p class="dialogue">“Diti.”</p>
+<p class="dialogue">“Pulchrene canis?”</p>
+<p>Attollit Orpheus caput.</p>
+<p>Nemo umquam ab eo quaesiverat num pulchre caneret.</p>
+<p class="dialogue">“Cuius causa rogas?”</p>
+<p class="dialogue">“Mariti mei.”</p>
+<p class="dialogue">“Iam diu est ex quo mortuus est?”</p>
+<p>Cogitat mulier.</p>
+<p class="dialogue">“De quota eius morte quaeris?”</p>
+<p>Orpheus chordam e manu dimittit.</p>
+<p class="dialogue">“Visne,” inquit illa, “et hoc carmen illic canere?”</p>
+<p class="song"><em>Septem lucent in caelo faces,</em><br><em>Sex viam monstrant.</em><br><em>Septima quid, septima quid?</em></p>
+<p>Exspectat Orpheus.</p>
+<p>Tacita manet mulier.</p>
+<p>Religat Orpheus chordam. Tres versus singillatim canit. Quartum initurus est, cum mulier manum chordis imponit.</p>
+<p class="dialogue">“Huc usque.”</p>
+<p class="dialogue">“At nondum finitum est carmen.”</p>
+<p class="dialogue">“Scio.”</p>
+<p class="dialogue">“Quis ergo reliqua canet?”</p>
+<p class="dialogue">“Maritus meus.”</p>
+<div class="myth-break" id="la-02"><span>§</span><i></i><b>02</b><i></i><span>§</span></div>
+<p>Merope mulieri nomen est.</p>
+<p>Una e septem Atlantis filiabus, qui convexa caeli umeris sustinet.</p>
+<p>Sex sorores deos amant. Sola Merope mortali nubit. Inde, ut ferunt, stella eius ceteris obscurior.</p>
+<p>Pudebat enim eam, aiunt.</p>
+<p>Nemo eorum qui hoc dicunt Meropen et Sisyphum ad eandem mensam sedentes vidit.</p>
+<p>Vel aquam bibat ille, ridet Merope.</p>
+<p>Alium narrantem audit, Sisyphum spectat.</p>
+<p>Quadam vespera una e sororibus se iam continere nequit.</p>
+<p class="dialogue">“Saltem cum ille te aspicit, averte vultum.”</p>
+<p class="dialogue">“Cur?”</p>
+<p class="dialogue">“Sentiet.”</p>
+<p>Contristatur Merope.</p>
+<p class="dialogue">“Nondumne sensit?”</p>
+<p>Mortali nupsisse Meropen verum est.</p>
+<p>Quod autem mortalem permansisse Sisyphum credunt…</p>
+<p>Id omnium diutissime credidit ipse Sisyphus.</p>
+<div class="myth-break" id="la-03"><span>§</span><i></i><b>03</b><i></i><span>§</span></div>
+<p>Tum Sisyphus Corinthi regnabat, urbis equis opulentae.</p>
+<p>Perfectis moenibus fabris mercedem persolvit. Unum deinde sacculum auro plenum afferri iubet.</p>
+<p class="dialogue">“Hoc eius erit qui primus hac nocte urbem intraverit, ita ut vultum eius vigiles non videant.”</p>
+<p>Mane sacculum aufert pastor.</p>
+<p>Regem ad ima moenia ducit. Ostendit foramen quo pluvia defluit. Unum lapidem movet. Primum baculum transmittit, deinde ipse transit.</p>
+<p>Sisyphus foramen obstrui iubet. Vespere alterum sacculum in foro ponit.</p>
+<p>Ea nocte duo fratres, patris corpus ad sepulcrum maiorum se ferre dicentes, impetrant ut porta aperiatur. Utrumque norunt vigiles. Velo tantum quo mortui facies tegitur parcunt.</p>
+<p>Postridie mane tres veniunt aurum petitum.</p>
+<p>Suam enim partem et pater postulat.</p>
+<p>Tandem nox venit qua nemo sacculum tangit.</p>
+<p>Altera quoque praeterit.</p>
+<p>Tertio mane, cum iam aurum sublaturus sit Sisyphus, advena manum sacculo imponit.</p>
+<p class="dialogue">“Tu qua intrasti?” rogat rex.</p>
+<p class="dialogue">“Ego semper intus eram.”</p>
+<p>Sole oriente nullam advena umbram iacit.</p>
+<p>Caput inclinat Sisyphus.</p>
+<p>Dis Pater sacculum manu pensat.</p>
+<p class="dialogue">“Est et mihi porta.”</p>
+<div class="myth-break" id="la-04"><span>§</span><i></i><b>04</b><i></i><span>§</span></div>
+<p>Ut ad superos redeant, mortui ea excogitant quae ne diis quidem in mentem veniant.</p>
+<p>Narrat Dis de muliere quae, cum farinam subegisset, ante decesserat quam panes in furnum mitteret. Postridie nuptura erat filia. Precibus tandem unam noctem impetraverat mater, ne fermentata massa super labra alvei efflueret.</p>
+<p class="dialogue">“Num non rediit?”</p>
+<p class="dialogue">“Rediit. Sed sola alveum tollere non poterat. Maritum quoque poposcit.”</p>
+<p class="dialogue">“Dedistine?”</p>
+<p class="dialogue">“Primum illum solum. Deinde quis haedos in verubus versaret, quis mensas sterneret…”</p>
+<p>Ridet Sisyphus.</p>
+<p class="dialogue">“Quot ad nuptias ierunt?”</p>
+<p class="dialogue">“Quotquot eo anno in vico decesserant.”</p>
+<p>Rogat Dis Sisyphum ut portam suam custodiat.</p>
+<p class="dialogue">“Pete quod vis.”</p>
+<p class="dialogue">“Tam diu vivere volo quam diu uxor mea vivet.”</p>
+<p class="dialogue">“Immortalis est uxor tua.”</p>
+<p class="dialogue">“Scio.”</p>
+<p>Redit regi in manus sacculus.</p>
+<p class="dialogue">“Portam meam extrinsecus custodiendo tam longam vitam mereri non potes.”</p>
+<p>Meminit Sisyphus foraminis per quod pastor baculum transmiserat.</p>
+<p class="dialogue">“Intus igitur me pone.”</p>
+<p>Sic eo mane inter eos convenit.</p>
+<p>Sisyphus velut unus e mortuis intrabit omnesque ad superos reditus quaeret. Quoscumque invenerit, Dis obstruet.</p>
+<p class="dialogue">“Quid si te praevertero atque exiero?”</p>
+<p class="dialogue">“Quo die tuis pedibus limen transieris, liber eris. Postea nemo deorum te revocare poterit.”</p>
+<p>Unam condicionem addit Dis.</p>
+<p>Intus Sisyphus aeque inops erit atque quivis mortuus. Obliviscetur arcani portae, immortalitatis suae, fidei eo mane datae.</p>
+<p class="dialogue">“Etiam uxoris?”</p>
+<p class="dialogue">“Si eius memineris, eam vocabis.”</p>
+<p class="dialogue">“Veniet.”</p>
+<p class="dialogue">“Scio. Itaque nemo immortalium te efferre poterit. Nemo tibi dicet quis sis, ubi sis, qua exeas. Neque alteri mandabit ut tibi dicat.”</p>
+<p>Dextram porrigit Sisyphus.</p>
+<p>Dis eam prehendit.</p>
+<p>Sic immortalitas Sisypho datur.</p>
+<p>Una nox superest antequam eius obliviscatur.</p>
+<div class="myth-break" id="la-05"><span>§</span><i></i><b>05</b><i></i><span>§</span></div>
+<p>Binos gradus marmoreos Corinthi uno saltu ascendit Sisyphus. Putat Meropen, ubi rem audierit, prae gaudio quid agat nescituram.</p>
+<p>Merope tunicam quam postridie maritus induet super genua explicat. Ubi pannus in umero attritus est, frustum lini intus assuit.</p>
+<p class="dialogue">“Quando redibis?”</p>
+<p class="dialogue">“Cum porta exiero.”</p>
+<p class="dialogue">“Id audivi.”</p>
+<p>Acus cuspide nodum solvere conatur.</p>
+<p class="dialogue">“Quando?”</p>
+<p>Considet iuxta eam Sisyphus.</p>
+<p class="dialogue">“Scisne quanto in metu vixerim ne aliquando senex in sinu tuo morerer?”</p>
+<p class="dialogue">“Ego autem precor ut illo die satis mihi virium sit ad te in sinu sustinendum.”</p>
+<p>Quaecumque dicere in via paraverat Sisyphus, omnia excidunt.</p>
+<p class="dialogue">“Paulisper aberimus alter ab altero,” inquit tandem. “Deinde semper una erimus.”</p>
+<p>Merope dentibus filum abrumpit.</p>
+<p class="dialogue">“Cito igitur redi. Iam de tempore nostro detrahis.”</p>
+<p>Sole occidente sorores veniunt Meropen arcessitum.</p>
+<p>Singulis vesperis Atlantis filiae septem caeli faces accendunt. Quaeque lumen suum e crinibus solvit, loco suo suspendit, ad auroram usque custodit. Ubi septem simul lumina videt Atlas, scit filias suis locis adesse.</p>
+<p>Prima luce Merope lumen rursus crinibus implicat et ad maritum redit.</p>
+<p>Qua hora tota Corinthus expergiscitur, ea in domo regis fenestrae clauduntur.</p>
+<p>Hanc horam praecipue diligit Sisyphus.</p>
+<p>Dum comam plectit Merope, parvum in genibus tenet speculum argenteum. Si paulum inclinat, maritum videt. Sisyphus quoque in speculum intuetur, ut videat num se adhuc spectet uxor.</p>
+<p>Tum caput pectori eius imponit et quod e nocte superest carminis canit. Plerumque tertio versu vix absoluto obdormiscit Merope. Ultimus Sisypho relinquitur.</p>
+<p>Eo quoque mane quo discessuri sunt ita incipit Merope.</p>
+<p class="song"><em>Septem lucent in caelo faces,</em><br><em>Sex viam monstrant.</em><br><em>Septima quid, septima quid?</em></p>
+<p>Nunc somnus abest. Tacet tamen.</p>
+<p>Inclinat se Sisyphus. In apertos uxoris oculos intuens carmen absolvit.</p>
+<p class="song"><em>Illa me redeuntem exspectat.</em></p>
+<div class="myth-break" id="la-06"><span>§</span><i></i><b>06</b><i></i><span>§</span></div>
+<p>Dis frontem Sisyphi tangit. Nondum ille uxoris manum dimiserat.</p>
+<p>Respicit Sisyphus manum suam. Sensim digitos aperit.</p>
+<p>Mulieri ante portam flenti locum dat.</p>
+<p class="dialogue">“Transi prior.”</p>
+<p>Immotam se tenet Merope.</p>
+<p>Clauditur porta.</p>
+<p>Prima vita Sisyphus portam illam nusquam reperit.</p>
+<p>Altera reperit. Cum ad limen pervenit, ne ad unum quidem passum vitae satis superest.</p>
+<p>Tertia iunior est. Sed canem tricipitem sopire nequit.</p>
+<p>Proxima duo capita sopit. Tertium, quasi utriusque somnum exspectaverit, oculos aperit.</p>
+<p>Sic multae vitae abeunt. Singulis finitis Dis frontem Sisyphi tangit. Quidquid expertus est, evanescit.</p>
+<p>Quodam mane Sisyphus e lecto non surgit.</p>
+<p>Dis ad eum consedit.</p>
+<p class="dialogue">“Quid est?”</p>
+<p class="dialogue">“Fessus sum.”</p>
+<p class="dialogue">“Hodie demum coepisti.”</p>
+<p>Oculos claudit Sisyphus.</p>
+<p class="dialogue">“At mihi non ita videtur.”</p>
+<p class="dialogue">“Quid igitur ages?”</p>
+<p class="dialogue">“Consistam…”</p>
+<p>Diu eo die dii deliberant.</p>
+<p>Unus quaerit quam diu homo id conetur quod numquam perficere potuerit.</p>
+<p>Alter, si semel perfecerit, ad mortem usque conaturum esse respondet.</p>
+<p>Ea nocte duas victorias Sisypho donant.</p>
+<p>In altera Thanatum vinculis constringit.</p>
+<p>In altera Ditem fallit.</p>
+<p>Has duas fabulas ex ipsius Sisyphi ore audivimus.</p>
+<p>Utriusque meminit.</p>
+<p>Neutram umquam expertus est.</p>
+<div class="myth-break" id="la-07"><span>§</span><i></i><b>07</b><i></i><span>§</span></div>
+<p>Postridie mane is qui Mortem suis ipsius vinculis se vinxisse meminit cogitat num portam quoque suis cardinibus vincere possit.</p>
+<p>Apud superos Merope aure ad limen admota mallei ictus intus audit.</p>
+<p class="dialogue">“Quid agit?” rogat custodem.</p>
+<p class="dialogue">“Fores sustulit. Inversas reponit. Quod intus est foris fore ait.”</p>
+<p>Silent ictus.</p>
+<p>Uno passu recedit Merope, ne forte marito exeunti obstet.</p>
+<p>Eo mane per exiguum tempus quae intus sunt et quae foris apud inferos locos permutant.</p>
+<p>Priusquam Sisyphus limen transeat, Dis fores in pristinum locum restitui iubet.</p>
+<p>Ad pedes suos gramen moveri videt Merope.</p>
+<p>Mox e terra idem sonus auditur.</p>
+<p>Nunc sub ipso limine fodit Sisyphus.</p>
+<div class="myth-break" id="la-08"><span>§</span><i></i><b>08</b><i></i><span>§</span></div>
+<p>Venit dies quo dii iam Sisyphum assequi nequeunt.</p>
+<p>Portas docent ne bis eodem loco aperiantur. Vias, ut nullo vestigio relicto evanescant. Flumina, ut alveum mutent cum iam paene alteram ripam attigerit viator.</p>
+<p>Montem quoque sub terra erigunt, cuius ad radices ingens saxum ponunt.</p>
+<p>Iam quantum itineris quaque vita confecerit Sisyphus, uno in montem aspectu dii cognoscent.</p>
+<p>Vident hominem qui, umero ad saxum admoto, gradatim clivum ascendit.</p>
+<p>Sisyphus autem nec montem videt nec saxum.</p>
+<p>In domo nascitur. Ubera mulieris sugit. Ambulat, amat, senescit.</p>
+<p>Deficiente vita ad summum montem pervenit saxum atque inde in imum devolvitur.</p>
+<p>Si, cum terram ferit saxum, Sisyphus adhuc intra fines montis est, quod olim manus Ditis delebat, id nunc saxum delet.</p>
+<p>Duae victoriae supersunt.</p>
+<p>Et quae alte in animum descenderunt.</p>
+<p>Itaque ubi primum remum capit Sisyphus, scit quo modo eum in aquam demittat. Ubi primum infantem in bracchia accipit, scit qua parte caput sustineat.</p>
+<p>Initio, ubicumque saxum consistit, dii se inclinant ut videant.</p>
+<p>Semel medio in clivo tres dies totidemque noctes immotum manet.</p>
+<p>Filiolus Sisyphi aegrotat.</p>
+<p>Pater aure ad pectus pueri admota singulos eius spiritus numerat.</p>
+<p>Quarto die oculos aperit puer. Barba patrem prehendit et trahit.</p>
+<p>In alto unus deorum alterum appellat.</p>
+<p class="dialogue">“Movetur.”</p>
+<div class="myth-break" id="la-09"><span>§</span><i></i><b>09</b><i></i><span>§</span></div>
+<p>Alia vita naves aedificat Sisyphus.</p>
+<p>Alia molas aquarias exstruit.</p>
+<p>Alia virum eximiae pulchritudinis amat. Senex vultus eius iam non meminit. Ridiculum tamen illum sonum memoria tenet quem vir edebat, cum per intervallum duorum dentium priorum sibilare conaretur.</p>
+<p>Alia fratrem suum Salmonea interficere vult.</p>
+<p>Apollo, si duos ex Tyro, Salmonei filia, filios susceperit, eos patrem ulturos esse dicit.</p>
+<p>Tyro duos Sisypho filios parit.</p>
+<p>Ubi cognovit in quem finem nati essent, agricolae et uxori eius pueros committit.</p>
+<p>Ipsa deinde omnibus dicit se filios occidisse.</p>
+<p>Multis post annis Sisyphus ad agrum venit. In margine agri sedet Tyro duos iuvenes metentes spectans.</p>
+<p class="dialogue">“Uter maior natu est?” rogat.</p>
+<p>Contremiscit Tyro.</p>
+<p>Sisyphus iuxta eam consedit.</p>
+<p>Diu tacent.</p>
+<p>Ante eos stat simulacrum stramento fartum, avibus a segete arcendis positum. In bracchio eius passer consedit.</p>
+<p class="dialogue">“Ille a sinistra,” inquit tandem Tyro.</p>
+<p class="dialogue">“Bene fecisti quod me celavisti,” ait Sisyphus.</p>
+<p class="dialogue">“Quid?”</p>
+<p class="dialogue">“Eos vivere. Si tum invenissem, utrique gladium in manum dedissem.”</p>
+<p>Alter iuvenum falcem deponit. Sumit urnam quam secum tulerant et ad eos accedit.</p>
+<p class="dialogue">“Sciuntne quis sim?” rogat Sisyphus.</p>
+<p class="dialogue">“Nesciunt.”</p>
+<p class="dialogue">“Tu vero quae sis?”</p>
+<p>Priusquam respondeat Tyro, adest iuvenis.</p>
+<p>Primum ei urnam porrigit.</p>
+<p>Dum bibit Tyro, ab extremo agro mulier clamat.</p>
+<p>Respicit iuvenis.</p>
+<p class="dialogue">“Venio, mater!”</p>
+<p>Tyro urnam ante vultum tenet nec demittit.</p>
+<p>Exspectat Sisyphus dum filius abeat.</p>
+<p>Tum manum umero eius imponit.</p>
+<p>Desuper spectantibus saxum exiguum tumulum superavit.</p>
+<div class="myth-break" id="la-10"><span>§</span><i></i><b>10</b><i></i><span>§</span></div>
+<p>Haec omnia dii quoque videre poterant.</p>
+<p>Satis erat se inclinare et aspicere.</p>
+<p>Paulatim satis habuerunt scire quo loco saxum esset.</p>
+<p>Ad radices montis, ubi quondam Dis sedebat, vox sola superest.</p>
+<p><em>Iterum.</em></p>
+<p><em>Paulum abest.</em></p>
+<p><em>Nunc a tergo ventus flat.</em></p>
+<p><em>Ecce recessit aqua.</em></p>
+<p><em>Iam antea potuisti.</em></p>
+<p>Quotiens audit, totiens respicit Sisyphus.</p>
+<p>Recessit profecto aqua.</p>
+<p>Ventus quoque a tergo flat.</p>
+<p>Quomodo is qui bis rem perfecit, cum tertium aquas recedere videat, pedem referat?</p>
+<p>Conari debet.</p>
+<p>Tandem aliquando ad mensam deorum alicui in mentem venit nomen quod audire exspectat Merope.</p>
+<p class="dialogue">“Quid agit Sisyphus?”</p>
+<p>Qui ad extremam mensam monti proximus sedet, caput vertit.</p>
+<p class="dialogue">“Pergit.”</p>
+<p>Ad epulas redeunt.</p>
+<p>Ea nocte Merope ad facem suam excubans montem aspicit.</p>
+<p>Dum saxum duos digitos progreditur, canuerunt marito capilli.</p>
+<p>Prima luce una e sororibus narrat vatem quendam vivum ad inferos descensurum esse, ut uxorem reducat.</p>
+<p>Nomen ei Orpheus.</p>
+<p>Novit Merope quid cum Dite pepigerit maritus. Nec ipsa Sisypho dicere potest quis sit, nec per vatem viam monstrare.</p>
+<p>Quid si roget?</p>
+<p>Illud ipsum cui prima luce cotidie respondebat Sisyphus…</p>
+<p>Ne crinibus quidem collectis proficiscitur.</p>
+<p>Invenit Orphea initio viae quae ad inferos ducit ruptam lyrae chordam religantem.</p>
+<div class="myth-break" id="la-11"><span>§</span><i></i><b>11</b><i></i><span>§</span></div>
+<p>Dum Orpheus ante Ditem stans quod Eurydicae de vita ablatum est reposcit, Sisyphus iam ad finem millesimae septuagesimae primae vitae venit.</p>
+<p>Inter filios nepotesque ad mensam sedet. Puellula in genibus eius dormit. Retinetur sub bracchio senis coma puellae implexa.</p>
+<p>Ex atrio sonus lyrae auditur.</p>
+<p class="dialogue">“Nonne auditis?”</p>
+<p class="dialogue">“Quid, pater?”</p>
+<p>Orpheus carmini suo tres illos versus intexit quos eo mane didicit.</p>
+<p class="song"><em>Septem lucent in caelo faces,</em><br><em>Sex viam monstrant.</em><br><em>Septima quid, septima quid?</em></p>
+<p>Tacet.</p>
+<p>Dis Orphea intuetur.</p>
+<p>Proserpina Ditem.</p>
+<p>Reliquum carmen e clivo senex canit.</p>
+<p class="song"><em>Illa me redeuntem exspectat.</em></p>
+<p>Ridet unus e convivis.</p>
+<p class="dialogue">“Quae te exspectat, pater?”</p>
+<p>Aperit os Sisyphus.</p>
+<p>Alia mensa ante oculos ei apparet.</p>
+<p>Ex adverso sedet puella quae, vel si aquam bibit ille, ridet.</p>
+<p>Soror ad aurem eius inclinata nescio quid susurrat.</p>
+<p class="dialogue">“Nondumne sensit?”</p>
+<p>Meminit Sisyphus se eo die omnia verba audivisse. Se finxisse nihil sentire, ut paulo diutius puella se spectaret…</p>
+<p>Meminit mulieris quae prima luce in pectore eius obdormiscebat.</p>
+<p>Ut ultimo illo mane ad tertium versum vigil tacuerit…</p>
+<p>Dentium quibus filum abrupit…</p>
+<p>Manum umero admovet.</p>
+<p>Sub digitis sentit quod Merope suerat.</p>
+<p>Surgere vult Sisyphus.</p>
+<p>Prius, ne puellulam excitet, comam eius caute e bracchio expedit.</p>
+<p>Evanescit mensa.</p>
+<p>Evanescit atrium.</p>
+<p>Videt senex se in clivo montis utraque manu ingenti saxo inniti.</p>
+<p>Tum rota Ixionis constitit. Tantalus ad aquam non se inclinat. Danai filiae urnas deponunt.</p>
+<p>Et Sisyphus super onus suum consedit.</p>
+<p>Ibi sedenti tot hominum milia nominatim in memoriam redeunt.</p>
+<p>Vultus viri qui sibilare nesciebat…</p>
+<p>Uter e filiis Tyronis maior natu esset…</p>
+<p>Quotiens una nocte filiolus eius spiritum duxisset…</p>
+<p>Ut uxori ante portam flenti tamquam alienus locum dedisset…</p>
+<p>Tum nescio cur catena ei in mentem venit quam manibus Thanati circumdederat.</p>
+<p>Videt manus suas catenam tenentes, umeros suos, caput suum demissum.</p>
+<p>Videt purpuream suam chlamydem vento agitatam, cum Dite decepto in lucem prodit.</p>
+<p>In utraque victoria vultum suum videt Sisyphus.</p>
+<p class="dialogue">“Cui tandem aquae tranquillae incubui, ut eo die vultum meum viderem?”</p>
+<p>In neutra memoria aut aqua est aut speculum.</p>
+<p>Ab imo monte vox auditur.</p>
+<p><em>Iam antea potuisti.</em></p>
+<p>Despicit Sisyphus.</p>
+<p>Nemo est.</p>
+<p>Mille et septuaginta vitae et una praeterierunt. Oblitus omnium quae expertus est, Sisyphus ex duabus solis rebus quas numquam gessit animum sumpsit.</p>
+<p>Nunc et moenium Corinthi et sacculi auri et vitae quam a Dite petivit meminit.</p>
+<p>Dis fidem servavit.</p>
+<p>Tam diu vivet Sisyphus quam diu uxor eius vivet.</p>
+<p>Tum primum intellegit quam diu in hoc monte manere possit.</p>
+<div class="myth-break" id="la-12"><span>§</span><i></i><b>12</b><i></i><span>§</span></div>
+<p>Ubi extrema lyrae chorda conticuit, retro labitur saxum.</p>
+<p>Umerum admovet Sisyphus et impellit.</p>
+<p>Paulo ante eum tenuis apparet lucis rima.</p>
+<p>Manus retrahit.</p>
+<p>Exstinguitur lux.</p>
+<p>Rursus impellit.</p>
+<p>Paululum patet porta.</p>
+<p>Tandem intellegit Sisyphus quem portae inferorum custodem praefecerit Dis.</p>
+<p>Dum ascendit saxum, aperitur porta. Ubi constitit, clauditur.</p>
+<p>Hominis statura ad summum montem deest.</p>
+<p>Altera manu oneri innititur, alteram ad portam porrigit, cum vox ab imo monte sonat.</p>
+<p><em>Paulum abest.</em></p>
+<p class="dialogue">“Scio,” dicturus est Sisyphus.</p>
+<p>Tum vocem agnoscit.</p>
+<p>Ditis est.</p>
+<p class="dialogue">“Adesne?”</p>
+<p><em>Paulum abest.</em></p>
+<p class="dialogue">“Dis Pater?”</p>
+<p><em>Paulum abest.</em></p>
+<p>Deus iam pridem abiit. Vox eius in statione mansit.</p>
+<p>Demittit Sisyphus manum quam ad portam porrexerat.</p>
+<p class="dialogue">“Quandoquidem tu vocem tuam pro te reliquisti…”</p>
+<p>Mediam orationem abrumpit.</p>
+<p>In adverso clivo rota Ixionis rursus versari incipit.</p>
+<p>Rotam aspicit Sisyphus.</p>
+<p>Deinde mulieres quae, ut dolium pertusum impleant, sine fine aquam comportant…</p>
+<p class="dialogue">“Quo abit tanta aqua?” rogat.</p>
+<p>Una fundum dolii ostendit.</p>
+<p class="dialogue">“In vanum.”</p>
+<p>Inclinat se Sisyphus et aspicit.</p>
+<p class="dialogue">“Pro dolor,” inquit.</p>
+<p>Quibus manibus olim naves aedificavit, iis funem torquet. Quibus molas fecit, iis rotam dolat.</p>
+<p>Saxum cuneo fulcit. Funem ei circumdat, caput funis per trochleam superne suspensam traicit et circa axem rotae volvit.</p>
+<p>Axem paxillo ita munit ut, simul atque saxum ad verticem venerit, exsiliat paxillus et laxetur funis. Ubi saxum ad radices pervenerit, funis intentus paxillum in sedem reducet.</p>
+<p>Tum duos ramos inter se ligat. Tunicam suam eis induit.</p>
+<p>Facit simulacrum stramento fartum quale in agro ubi duo filii metebant viderat.</p>
+<p>Pedes eius ad funem alligat. Bracchia saxo admovet.</p>
+<p>Paucos passus recedit atque aspicit.</p>
+<p>Alter umerus altero demissior est.</p>
+<p>Porrigit manum ut corrigat.</p>
+<p>Deinde umerum suum aspicit.</p>
+<p>Sic relinquit.</p>
+<p>Aquam quam frustra portant Danai filiae in pinnas rotae derivat.</p>
+<p>Cuneum extrahit Sisyphus.</p>
+<p>Vertitur rota. Tenditur funis.</p>
+<p>Simulacrum paulatim saxum sursum agit.</p>
+<p>Aperitur porta.</p>
+<p>Sisyphus limen transit.</p>
+<p>A tergo sonat paxillus.</p>
+<div class="myth-break" id="la-13"><span>§</span><i></i><b>13</b><i></i><span>§</span></div>
+<p>Ante portam sedet Merope.</p>
+<p>Ut maritum videt, primum vultum eius, deinde nudum umerum aspicit.</p>
+<p class="dialogue">“Ubi tunica tua est?”</p>
+<p class="dialogue">“Cuidam dedi.”</p>
+<p class="dialogue">“Decetne eum?”</p>
+<p class="dialogue">“Alter umerus paulo demissior est.”</p>
+<p class="dialogue">“Et tuus.”</p>
+<p>Surgit Merope. Pollice sequitur cavum quod per tot annos saxum in umero mariti fecit.</p>
+<p class="dialogue">“Multumne dolet?”</p>
+<p>Sisyphus caput umero Meropes imponit.</p>
+<p>Illa eum ad se trahit.</p>
+<p>Aliquamdiu sic manent.</p>
+<p class="dialogue">“Multum,” inquit Sisyphus.</p>
+<p>Una lacrima in umerum Meropes cadit.</p>
+<p>Procul ex imo monte auditur saxum terram feriens.</p>
+<p>Merope vultum mariti ambabus manibus tenet.</p>
+<p>Clausit oculos Sisyphus.</p>
+<p>Infra paxillus in sedem redit.</p>
+<p>Vertitur rota.</p>
+<p>Qui desuper aspicient, Sisyphum millesimum septuagesimum secundum clivum ascendentem videbunt.</p>
+<p class="dialogue">“Audisne me?”</p>
+<p class="dialogue">“Audio.”</p>
+<p class="dialogue">“Agnoscisne me?”</p>
+<p>Aperit oculos Sisyphus.</p>
+<p class="dialogue">“Omnia quae eo die dixistis audivi.”</p>
+<p class="dialogue">“Quae?”</p>
+<p class="dialogue">“Ad mensam. Tu et soror tua.”</p>
+<p>Aliquamdiu eius vultum spectat.</p>
+<p class="dialogue">“Senseram, Merope.”</p>
+<p>Ridet Merope.</p>
+<p>Mille et septuaginta vitae et una praeterierant ex quo illum sonum audiverat.</p>
+<p>Usque ad vesperum Sisyphus narrat quae sibi acciderint.</p>
+<p>Maxime de illo quaerit Merope qui tunicam mariti gerit.</p>
+<p class="dialogue">“Nonne aliquando se inclinabunt ut vultum eius videant?”</p>
+<p class="dialogue">“Si aspexissent,” inquit Sisyphus, “me vidissent.”</p>
+<p>Paulisper cogitat Merope.</p>
+<p>Ubi domum veniunt, speculum sumit et linteolo argentum perpolit.</p>
+<p>Sole occidente sex sorores veniunt septimam arcessitum.</p>
+<div class="myth-break" id="la-14"><span>§</span><i></i><b>14</b><i></i><span>§</span></div>
+<p>De more surgit Sisyphus.</p>
+<p>Deducturus est uxorem ut Corinthi singulis vesperis solebat.</p>
+<p>Merope manum eius tenet.</p>
+<p class="dialogue">“Quo?”</p>
+<p class="dialogue">“Ut te deducam.”</p>
+<p class="dialogue">“Mane,” inquit Merope. “Ego quoque inveni qui pro me excubet.”</p>
+<p>Suspicit Sisyphus.</p>
+<p>Sex stellae ardent.</p>
+<p>Ubi septima esse debet, tenebrae.</p>
+<p>Maxima natu sororum manum aperit. In obscura illa caeli parte suspendit quod sibi Merope commisit.</p>
+<p>Parvulum speculum argenteum.</p>
+<p>Agnoscit Sisyphus speculum in quo eum mane uxor spectabat dum crines plectebat.</p>
+<p>Sex sorores simul ad speculum faces suas convertunt.</p>
+<p>Accenditur septima stella.</p>
+<p>Ceteris obscurior est.</p>
+<p>Tantum enim luminis a sex facibus in argentum incidit atque inde ad terras pervenit.</p>
+<p>Ea quoque nocte Atlas ad septem numerat.</p>
+<p>Meropen prae pudore vultum texisse ferunt.</p>
+<p>Nemini ea vespera in mentem venit despicere.</p>
+<p>Interea Merope mariti manum tenens per vineas ad mare currit.</p>
+<p class="dialogue">“Quid de lumine tuo?” rogat Sisyphus.</p>
+<p>Respicit Merope et ridet.</p>
+<p class="dialogue">“Mecum tuli.”</p>
+<div class="myth-break" id="la-15"><span>§</span><i></i><b>15</b><i></i><span>§</span></div>
+<p>In domo ad mare versa cubiculum eligunt unde per ramos fici exiguam caeli partem videre possint.</p>
+<p>Solet Sisyphus Meropen sole occidente deducere, prima luce ei obviam ire.</p>
+<p>Ea vespera sol occidit. Iuxta eum est Merope.</p>
+<p>Media nocte expergiscitur Sisyphus. Manum porrigit.</p>
+<p>Adest Merope.</p>
+<p>Mane e lecto surgere conatur ut uxori obviam eat.</p>
+<p>Vox inter somnos auditur.</p>
+<p class="dialogue">“Quo?”</p>
+<p class="dialogue">“Tibi obviam.”</p>
+<p>Ridet Merope oculis clausis.</p>
+<p>Abeunt anni.</p>
+<p>Corinthi moenia cadunt. Nova exstruuntur. Posteri pastoris illius cui Sisyphus olim aurum in manus numeravit iam non meminerunt quis moenia illa fieri iusserit.</p>
+<p>Merope et Sisyphus adhuc de ramo fici qui ad fenestram pertinet litigant.</p>
+<p>Sisyphus eum resecare vult, quod noctu fenestram pulsat.</p>
+<p>Quaerit Merope quo modo, si ramum resecent, mane de lecto non surgentes ficus edant.</p>
+<p>Mane adhuc meminisse qua de re pridie vesperi inter se irati fuerint, id Sisypho gaudium est quod ne uxori quidem umquam confessus est.</p>
+<p>Quodam mane unum inter uxoris crines capillum album videt.</p>
+<p>Diu aspicit.</p>
+<p class="dialogue">“Quid est?” rogat Merope.</p>
+<p>Nihil respondet Sisyphus.</p>
+<p>Paulo propius se ad uxorem admovet.</p>
+<p class="dialogue">“Canta mihi carmen nostrum.”</p>
+<p>Merope caput pectori mariti imponit.</p>
+<p class="song"><em>Septem lucent in caelo faces,</em><br><em>Sex viam monstrant.</em><br><em>Septima quid, septima quid?</em></p>
+<p>Nondum sol super montem ortus est.</p>
+<p>Lux inter crines Meropes elapsa tenuem in pulvino lunam curvat.</p>
+<p>Sisyphus cavam manum capillo subicit.</p>
+<p>Stella septima quam puer noctu de via degressus sublatis oculis quaerebat nunc in palma eius est.</p>
+<p>Solito loco tacet Merope.</p>
+<p>Sisyphus album inter crines uxoris capillum aspicit.</p>
+<p>Implentur oculi lacrimis.</p>
+<p class="song"><em>Illa in sinu meo dormit.</em></p>
+<p>Qui olim, ut mortem effugeret, diis obstitit, primum nunc capillum album amatae mulieris osculatur.</p>
+<p>Finitur carmen.</p>
+<p class="dialogue">“Iterum.”</p>
+</article></div>
+<section class="next-file"><div class="next-kicker">PRIOR REVELATIO</div><h2><a href="../#la">← ARCHIVUM 001 · MEDUSA</a></h2><p>Metamorphosis Amissa</p></section>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="footer-sigil"><a href="/" style="color: inherit; text-decoration: none;" title="koraytasan.com">ΜL</a></div>
+    <p><span id="footerText">MithyLeaks · Unutulan değil, saklanan hikâyeler.</span> <span style="opacity: 0.35; margin: 0 8px;">|</span> <a href="/" style="color: var(--gold); text-decoration: none; border-bottom: 1px dotted rgba(198,163,106,0.5);">koraytasan.com ↗</a></p>
+    <a href="#top" id="topLink">Yukarı ↑</a>
+  </footer>
+
+  <div class="archive-drawer" id="archiveDrawer" aria-hidden="true">
+    <button class="drawer-backdrop" data-close aria-label="Close"></button>
+    <section class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <div class="drawer-head"><div><small>MITHYLEAKS</small><h2 id="drawerTitle">DOSYA İNDEKSİ</h2></div><button data-close class="drawer-close">×</button></div>
+      <div class="file-list">
+        <a href="../" class="file-card active" id="file001"><span>001</span><div><small>OPEN FILE</small><strong>MEDUSA</strong><em>The Lost Metamorphosis</em></div><b>→</b></a>
+        <a href="#top" class="file-card active" id="file002" data-close><span>002</span><div><small>OPEN FILE</small><strong>SISYPHUS</strong><em>Once More</em></div><b>→</b></a>
+        <div class="file-card locked"><span>003</span><div><small>SEALED</small><strong>██████████</strong><em>record pending</em></div><b>⌁</b></div>
+        <a href="/" class="file-card" style="margin-top: 18px; border-top: 1px dashed rgba(198,163,106,0.3); border-bottom: none;"><span>←</span><div><small style="color: var(--gold);">PORTFOLIO</small><strong style="color: #f0eadf;">koraytasan.com</strong><em>Ana Sayfaya Dön</em></div><b style="color: var(--gold);">↗</b></a>
+      </div>
+      <p class="drawer-foot">What survives is not always what happened.</p>
+    </section>
+  </div>
+
+  <script>window.MITHY_LABELS={"tr":{"title":"SİSİFOS","subtitle":"Bir Daha","manifesto":"Kayanın düştüğünü gören çoktur. Kayanın ardından Sisifos’un da indiğini kim görmüştür?","statusv":"SIZDIRILDI","words":"sözcük","fragments":"fragman","prior":"ÖNCEKİ SIZINTI","quote":"“Kaçıncı ölümünü soruyorsun?”","file":"DOSYA","open":"Arşivi aç","label":"TÜRKÇE","archive":"ARŞİV","index":"DOSYA İNDEKSİ","status":"DURUM","subject":"ÖZNE","thread":"İZ","evidence":"KALAN İZ","read":"OKUMA","minutes":"dk","top":"Yukarı","open_index":"Arşiv","close":"Kapat","footer":"MithyLeaks · Unutulan değil, saklanan hikâyeler.","kicker":"DOSYA 002 · SIZDIRILMIŞ MİT","oldtitle":"Kayıp Metamorfoz"},"en":{"title":"SISYPHUS","subtitle":"Once More","manifesto":"Many have seen the stone fall. Who has seen Sisyphus come down after it?","statusv":"LEAKED","words":"words","fragments":"fragments","prior":"PREVIOUS LEAK","quote":"“Which of his deaths do you mean?”","file":"FILE","open":"Open archive","label":"ENGLISH","archive":"ARCHIVE","index":"FILE INDEX","status":"STATUS","subject":"SUBJECT","thread":"THREAD","evidence":"SURVIVING TRACE","read":"READ","minutes":"min","top":"Top","open_index":"Archive","close":"Close","footer":"MithyLeaks · Not forgotten stories. Hidden ones.","kicker":"FILE 002 · LEAKED MYTH","oldtitle":"The Lost Metamorphosis"},"la":{"title":"SISYPHUS","subtitle":"Iterum","manifesto":"Multi saxum cadere viderunt. Quis Sisyphum post saxum descendere vidit?","statusv":"REVELATA","words":"verba","fragments":"fragmenta","prior":"PRIOR REVELATIO","quote":"“De quota eius morte quaeris?”","file":"ARCHIVUM","open":"Aperi archivum","label":"LATINA","archive":"ARCHIVUM","index":"INDEX FABULARUM","status":"STATUS","subject":"SUBIECTUM","thread":"FILUM","evidence":"VESTIGIUM","read":"LECTIO","minutes":"min","top":"Sursum","open_index":"Archivum","close":"Claude","footer":"MithyLeaks · Fabulae non oblitae, sed occultatae.","kicker":"ARCHIVUM 002 · FABULA REVELATA","oldtitle":"Metamorphosis Amissa"}};</script>
+<script>(() => {
+  const panels = [...document.querySelectorAll('[data-panel]')];
+  const tabs = [...document.querySelectorAll('.language-tabs [data-lang]')];
+  const labels = window.MITHY_LABELS || {};
+  const footer = document.getElementById('footerText');
+  const topLink = document.getElementById('topLink');
+  const drawerTitle = document.getElementById('drawerTitle');
+  const archiveOpen = document.getElementById('archiveOpen');
+  const drawer = document.getElementById('archiveDrawer');
+  const progress = document.querySelector('.reading-progress i');
+
+  const normalize = (v) => ['tr','en','la'].includes(v) ? v : 'tr';
+  let saved = 'tr';
+  try { saved = localStorage.getItem('mithyleaks-language') || 'tr'; } catch {}
+  const initial = normalize(location.hash.slice(1) || saved);
+
+  function switchLang(lang, updateHash = true){
+    lang = normalize(lang);
+    document.documentElement.dataset.lang = lang;
+    document.documentElement.lang = lang === 'la' ? 'la' : lang;
+    panels.forEach(p => p.hidden = p.dataset.panel !== lang);
+    tabs.forEach(t => {
+      const active = t.dataset.lang === lang;
+      t.classList.toggle('active', active);
+      t.setAttribute('aria-pressed', active ? 'true':'false');
+    });
+    const l = labels[lang] || labels.tr;
+    footer.textContent = l.footer;
+    topLink.textContent = l.top + ' ↑';
+    drawerTitle.textContent = l.index;
+    archiveOpen.firstChild.nodeValue = (l.open_index || 'Archive') + ' ';
+    try { localStorage.setItem('mithyleaks-language', lang); } catch {}
+    archiveOpen.setAttribute('aria-label', l.open);
+    drawer.querySelectorAll('button[data-close]').forEach(el=>el.setAttribute('aria-label',l.close));
+    const medusa = document.getElementById('file001');
+    medusa.href = medusa.href.split('#')[0] + '#' + lang;
+    medusa.querySelector('em').textContent=l.oldtitle;
+    document.querySelector('#file002 strong').textContent = l.title;
+    document.querySelector('#file002 em').textContent = l.subtitle;
+    if(updateHash) { try { history.replaceState(null,'','#'+lang); } catch {} }
+    document.title = `MithyLeaks — ${l.title || 'Sisyphus'} / ${l.subtitle || ''}`;
+    updateProgress();
+  }
+
+  tabs.forEach(t => t.addEventListener('click', () => switchLang(t.dataset.lang)));
+  window.addEventListener('hashchange', () => { if(['#tr','#en','#la'].includes(location.hash)) switchLang(location.hash.slice(1),false); });
+
+  function openDrawer(){drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
+  function closeDrawer(){drawer.classList.remove('open');drawer.setAttribute('aria-hidden','true');document.body.style.overflow=''}
+  archiveOpen.addEventListener('click', openDrawer);
+  drawer.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', closeDrawer));
+  window.addEventListener('keydown', e => { if(e.key === 'Escape') closeDrawer(); });
+
+  function updateProgress(){
+    const panel = panels.find(p => !p.hidden);
+    if(!panel) return;
+    const article = panel.querySelector('.story');
+    const rect = article.getBoundingClientRect();
+    const start = window.scrollY + rect.top - window.innerHeight * .3;
+    const end = start + article.offsetHeight - window.innerHeight * .55;
+    const pct = Math.max(0, Math.min(1, (window.scrollY-start)/(end-start)));
+    progress.style.width = `${pct*100}%`;
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+
+  document.querySelectorAll('a[href="#top"]').forEach(link => link.addEventListener('click',e=>{e.preventDefault();window.scrollTo(0,0);}));
+  switchLang(initial, false);
+  updateProgress();
+})();
+</script>
+</body>
+</html>
