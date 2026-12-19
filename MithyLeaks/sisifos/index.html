@@ -75,13 +75,14 @@ a{color:inherit}.grain{position:fixed;inset:0;z-index:100;pointer-events:none;op
 @media(max-width:900px){.dossier-hero{grid-template-columns:1fr}.hero-copy h1{font-size:clamp(38px,14vw,88px)}.hero-sigil{width:min(52vw,280px)}}
 @media print{.grain,.site-header,.reading-progress,.archive-drawer,.next-file,.site-footer,.hero-sigil,.dossier-rail{display:none}.dossier-hero,.reading-grid,.story{display:block;padding:0;min-height:0}.story>p{font-size:12pt!important;line-height:1.35;margin-block:.75em}.myth-break{height:45px;break-after:avoid}html,body{background:white}body *{color:black!important}}
 </style>
+  <style>.drawer-panel{overflow:auto}.drawer-foot{position:static;margin:28px 0}.file-card small{color:#af996f}</style>
 </head>
 <body>
   <div class="reading-progress" aria-hidden="true"><i></i></div>
   <div class="grain" aria-hidden="true"></div>
 
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="MithyLeaks home">
+    <a class="brand" href="../" aria-label="MithyLeaks home">
       <span class="brand-mark" aria-hidden="true">Μ</span>
       <span>MITHY<span>LEAKS</span></span>
     </a>
@@ -569,7 +570,7 @@ a{color:inherit}.grain{position:fixed;inset:0;z-index:100;pointer-events:none;op
 <p>Şarkı biter.</p>
 <p class="dialogue">“Bir daha.”</p>
 </article></div>
-<section class="next-file"><div class="next-kicker">ÖNCEKİ SIZINTI</div><h2><a href="../#tr">← DOSYA 001 · MEDUSA</a></h2><p>Kayıp Metamorfoz</p></section>
+<section class="next-file"><div class="next-kicker">ÖNCEKİ SIZINTI</div><h2><a href="../medusa/#tr">← DOSYA 001 · MEDUSA</a></h2><p>Kayıp Metamorfoz</p></section>
 </section>
 <section class="language-panel" data-panel="en" lang="en" hidden>
 <header class="dossier-hero">
@@ -1046,7 +1047,7 @@ a{color:inherit}.grain{position:fixed;inset:0;z-index:100;pointer-events:none;op
 <p>The song ends.</p>
 <p class="dialogue">“Once more.”</p>
 </article></div>
-<section class="next-file"><div class="next-kicker">PREVIOUS LEAK</div><h2><a href="../#en">← FILE 001 · MEDUSA</a></h2><p>The Lost Metamorphosis</p></section>
+<section class="next-file"><div class="next-kicker">PREVIOUS LEAK</div><h2><a href="../medusa/#en">← FILE 001 · MEDUSA</a></h2><p>The Lost Metamorphosis</p></section>
 </section>
 <section class="language-panel" data-panel="la" lang="la" hidden>
 <header class="dossier-hero">
@@ -1523,7 +1524,7 @@ a{color:inherit}.grain{position:fixed;inset:0;z-index:100;pointer-events:none;op
 <p>Finitur carmen.</p>
 <p class="dialogue">“Iterum.”</p>
 </article></div>
-<section class="next-file"><div class="next-kicker">PRIOR REVELATIO</div><h2><a href="../#la">← ARCHIVUM 001 · MEDUSA</a></h2><p>Metamorphosis Amissa</p></section>
+<section class="next-file"><div class="next-kicker">PRIOR REVELATIO</div><h2><a href="../medusa/#la">← ARCHIVUM 001 · MEDUSA</a></h2><p>Metamorphosis Amissa</p></section>
 </section>
 </main>
 <footer class="site-footer">
@@ -1537,7 +1538,8 @@ a{color:inherit}.grain{position:fixed;inset:0;z-index:100;pointer-events:none;op
     <section class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
       <div class="drawer-head"><div><small>MITHYLEAKS</small><h2 id="drawerTitle">DOSYA İNDEKSİ</h2></div><button data-close class="drawer-close">×</button></div>
       <div class="file-list">
-        <a href="../" class="file-card active" id="file001"><span>001</span><div><small>OPEN FILE</small><strong>MEDUSA</strong><em>The Lost Metamorphosis</em></div><b>→</b></a>
+        <a class="archive-home" href="../" style="display:block;margin:20px 0 0;color:var(--gold);font:500 13px var(--sans);text-underline-offset:4px">← Tüm hikâyeler</a>
+        <a href="../medusa/" class="file-card active" id="file001"><span>001</span><div><small>OPEN FILE</small><strong>MEDUSA</strong><em>The Lost Metamorphosis</em></div><b>→</b></a>
         <a href="#top" class="file-card active" id="file002" data-close><span>002</span><div><small>OPEN FILE</small><strong>SISYPHUS</strong><em>Once More</em></div><b>→</b></a>
         <div class="file-card locked"><span>003</span><div><small>SEALED</small><strong>██████████</strong><em>record pending</em></div><b>⌁</b></div>
         <a href="/" class="file-card" style="margin-top: 18px; border-top: 1px dashed rgba(198,163,106,0.3); border-bottom: none;"><span>←</span><div><small style="color: var(--gold);">PORTFOLIO</small><strong style="color: #f0eadf;">koraytasan.com</strong><em>Ana Sayfaya Dön</em></div><b style="color: var(--gold);">↗</b></a>
@@ -1579,13 +1581,22 @@ a{color:inherit}.grain{position:fixed;inset:0;z-index:100;pointer-events:none;op
     drawerTitle.textContent = l.index;
     archiveOpen.firstChild.nodeValue = (l.open_index || 'Archive') + ' ';
     try { localStorage.setItem('mithyleaks-language', lang); } catch {}
-    archiveOpen.setAttribute('aria-label', l.open);
+    archiveOpen.setAttribute('aria-label', l.open || l.open_index);
     drawer.querySelectorAll('button[data-close]').forEach(el=>el.setAttribute('aria-label',l.close));
-    const medusa = document.getElementById('file001');
-    medusa.href = medusa.href.split('#')[0] + '#' + lang;
-    medusa.querySelector('em').textContent=l.oldtitle;
-    document.querySelector('#file002 strong').textContent = l.title;
-    document.querySelector('#file002 em').textContent = l.subtitle;
+    const home = '../#'+lang;
+    document.querySelector('.brand').href = home;
+    const homeLink = document.querySelector('.archive-home');
+    homeLink.href = home;
+    homeLink.textContent = '← '+({tr:'Tüm hikâyeler',en:'All stories',la:'Omnes fabulae'})[lang];
+    const medusa=document.getElementById('file001'),sisifos=document.getElementById('file002');
+    if (!medusa.hasAttribute('data-close')) medusa.href = '../medusa/#'+lang;
+    if (!sisifos.hasAttribute('data-close')) sisifos.href = '../sisifos/#'+lang;
+    medusa.querySelector('em').textContent = l.oldtitle || l.subtitle;
+    sisifos.querySelector('strong').textContent = lang==='tr'?'SİSİFOS':'SISYPHUS';
+    sisifos.querySelector('em').textContent = ({tr:'Bir Daha',en:'Once More',la:'Iterum'})[lang];
+    for (const card of [medusa,sisifos]) {
+      card.querySelector('small').textContent = ({tr:'DOSYA',en:'FILE',la:'ARCHIVUM'})[lang];
+    }
     if(updateHash) { try { history.replaceState(null,'','#'+lang); } catch {} }
     document.title = `MithyLeaks — ${l.title || 'Sisyphus'} / ${l.subtitle || ''}`;
     updateProgress();
