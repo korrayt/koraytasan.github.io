@@ -72,8 +72,17 @@ a{color:inherit}.grain{position:fixed;inset:0;z-index:100;pointer-events:none;op
 .next-file a{position:relative;z-index:1;text-decoration-thickness:1px;text-underline-offset:.2em}
 .hero-meta,.file-card small,.file-card>span,.file-card em{color:#af996f}
 .rail-value{line-height:1.6}
-@media(max-width:900px){.dossier-hero{grid-template-columns:1fr}.hero-copy h1{font-size:clamp(38px,14vw,88px)}.hero-sigil{width:min(52vw,280px)}}
-@media print{.grain,.site-header,.reading-progress,.archive-drawer,.next-file,.site-footer,.hero-sigil,.dossier-rail{display:none}.dossier-hero,.reading-grid,.story{display:block;padding:0;min-height:0}.story>p{font-size:12pt!important;line-height:1.35;margin-block:.75em}.myth-break{height:45px;break-after:avoid}html,body{background:white}body *{color:black!important}}
+.dossier-soundtrack{max-width:980px;margin:0 auto 64px;padding:48px 56px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(198,163,106,.045),rgba(13,11,9,.72));box-shadow:var(--shadow);position:relative}
+.soundtrack-kicker{font:600 9px var(--sans);letter-spacing:.26em;color:var(--gold);margin-bottom:14px;text-transform:uppercase}
+.dossier-soundtrack h2{font:500 clamp(22px,2.4vw,30px)/1.18 var(--display);margin:0 0 8px;color:#eee7db;letter-spacing:.03em}
+.soundtrack-sub{font:italic 400 18px/1.45 var(--serif);color:var(--muted);margin:0 0 26px}
+.soundtrack-frame{position:relative;width:100%;aspect-ratio:16/9;border:1px solid var(--line-strong);background:#050403;box-shadow:0 22px 60px rgba(0,0,0,.55);overflow:hidden}
+.soundtrack-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.soundtrack-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:16px;font:500 10px var(--sans);letter-spacing:.14em;color:#8c8274;text-transform:uppercase}
+.soundtrack-foot a{color:var(--gold);text-decoration:none;border-bottom:1px dotted rgba(198,163,106,.45);padding-bottom:2px}
+.soundtrack-foot a:hover{color:#f2eade;border-bottom-color:var(--gold)}
+@media(max-width:900px){.dossier-hero{grid-template-columns:1fr}.hero-copy h1{font-size:clamp(38px,14vw,88px)}.hero-sigil{width:min(52vw,280px)}.dossier-soundtrack{margin:0 22px 48px;padding:34px 24px}.soundtrack-foot{flex-direction:column;align-items:flex-start}}
+@media print{.grain,.site-header,.reading-progress,.archive-drawer,.dossier-soundtrack,.next-file,.site-footer,.hero-sigil,.dossier-rail{display:none}.dossier-hero,.reading-grid,.story{display:block;padding:0;min-height:0}.story>p{font-size:12pt!important;line-height:1.35;margin-block:.75em}.myth-break{height:45px;break-after:avoid}html,body{background:white}body *{color:black!important}}
 </style>
   <style>.drawer-panel{overflow:auto}.drawer-foot{position:static;margin:28px 0}.file-card small{color:#af996f}</style>
 </head>
@@ -570,6 +579,18 @@ a{color:inherit}.grain{position:fixed;inset:0;z-index:100;pointer-events:none;op
 <p>Şarkı biter.</p>
 <p class="dialogue">“Bir daha.”</p>
 </article></div>
+<section class="dossier-soundtrack" aria-label="Dosya Müziği">
+  <div class="soundtrack-kicker">SES KAYDI · DOSYA 002 MÜZİĞİ</div>
+  <h2>Mira Ft. Soner — Bir Daha</h2>
+  <p class="soundtrack-sub">“Yedi kandil yanar gökte, altısı yol gösterir. Ya yedinci?”</p>
+  <div class="soundtrack-frame">
+    <iframe src="https://www.youtube-nocookie.com/embed/f2JektiTJck?rel=0" title="Mira Ft. Soner — Bir Daha" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  <div class="soundtrack-foot">
+    <span>khrysaor · Türkçe Versiyon</span>
+    <a href="https://youtu.be/f2JektiTJck" target="_blank" rel="noopener noreferrer">YouTube’da Aç ↗</a>
+  </div>
+</section>
 <section class="next-file"><div class="next-kicker">ÖNCEKİ SIZINTI</div><h2><a href="../medusa/#tr">← DOSYA 001 · MEDUSA</a></h2><p>Kayıp Metamorfoz</p></section>
 </section>
 <section class="language-panel" data-panel="en" lang="en" hidden>
@@ -1047,6 +1068,18 @@ a{color:inherit}.grain{position:fixed;inset:0;z-index:100;pointer-events:none;op
 <p>The song ends.</p>
 <p class="dialogue">“Once more.”</p>
 </article></div>
+<section class="dossier-soundtrack" aria-label="Dossier Score">
+  <div class="soundtrack-kicker">AUDIO RECORD · FILE 002 SCORE</div>
+  <h2>S1R &amp; Evan Cross — AGAIN</h2>
+  <p class="soundtrack-sub">“Seven lamps burn high in the sky, six of them will light the way. And the seventh?”</p>
+  <div class="soundtrack-frame">
+    <iframe src="https://www.youtube-nocookie.com/embed/yzjiKvKDHcM?rel=0" title="S1R & Evan Cross — AGAIN" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  <div class="soundtrack-foot">
+    <span>Core Music London · English Version</span>
+    <a href="https://youtu.be/yzjiKvKDHcM" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+  </div>
+</section>
 <section class="next-file"><div class="next-kicker">PREVIOUS LEAK</div><h2><a href="../medusa/#en">← FILE 001 · MEDUSA</a></h2><p>The Lost Metamorphosis</p></section>
 </section>
 <section class="language-panel" data-panel="la" lang="la" hidden>
@@ -1524,6 +1557,18 @@ a{color:inherit}.grain{position:fixed;inset:0;z-index:100;pointer-events:none;op
 <p>Finitur carmen.</p>
 <p class="dialogue">“Iterum.”</p>
 </article></div>
+<section class="dossier-soundtrack" aria-label="Carmen Archivi">
+  <div class="soundtrack-kicker">TABULA SONI · ARCHIVUM 002 CARMEN</div>
+  <h2>SISIFOS &amp; MEROPE — ITERUM</h2>
+  <p class="soundtrack-sub">“Septem faces ardent caelo, sex iter monstrant nocte. Quid septima?”</p>
+  <div class="soundtrack-frame">
+    <iframe src="https://www.youtube-nocookie.com/embed/qGVXydEXnPo?rel=0" title="SISIFOS & MEROPE — ITERUM (Latin Song)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  <div class="soundtrack-foot">
+    <span>Core Music London · Versio Latina</span>
+    <a href="https://youtu.be/qGVXydEXnPo" target="_blank" rel="noopener noreferrer">In YouTube Audi ↗</a>
+  </div>
+</section>
 <section class="next-file"><div class="next-kicker">PRIOR REVELATIO</div><h2><a href="../medusa/#la">← ARCHIVUM 001 · MEDUSA</a></h2><p>Metamorphosis Amissa</p></section>
 </section>
 </main>
