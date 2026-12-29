@@ -4,6 +4,112 @@
  */
 window.KORAY_LYRICS = [
   {
+    "id": "kalsin",
+    "title": "Kalsın",
+    "subtitle": "Acoustic Indie Rock & Melancholic Pop · Single 2026",
+    "date": "2026",
+    "youtubeId": "GFjifA_dsLo",
+    "youtubeUrl": "https://www.youtube.com/watch?v=GFjifA_dsLo",
+    "tags": [
+      "Alternatif",
+      "İndie",
+      "Akustik Rock",
+      "Gece & Melankoli"
+    ],
+    "readTime": "4 dk",
+    "quote": "Ben çıkarım, bu şehir SANA KALSIN! Plakları sen sakla, duraklar zaten benim... Bi' kahve yaparım, soğursa bırakırım!",
+    "description": "khrysaor — Kalsın resmi şarkı sözleri ve 1080p lirik video kaydı. 'Toplarım çantamı, yolum bu sabah serin, çekerim kapımı, kalır ardımda yerin...'",
+    "genre": "Turkish Indie / Alternative Acoustic Rock / Melancholic Pop",
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Giriş (Intro)",
+        "lines": [
+          "Bırak... kalsın..."
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Ana Kanca (Main Hook)",
+        "lines": [
+          "Ben çıkarım, bu şehir SANA KALSIN!",
+          "Ben çıkarım, bu şehir SANA KALSIN!",
+          "Toplarım çantamı, yolum bu sabah serin,",
+          "Çekerim kapımı, kalır ardımda yerin!"
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Bölüm 1 (Verse 1)",
+        "lines": [
+          "Artık ne borçluyuz, ne kapımız çalsın,",
+          "Bırak, kalsın...",
+          "Plakları sen sakla, duraklar zaten benim,",
+          "Hadi, kalsın...",
+          "Kapatılsın kitaplar, anahtarlar, hesaplar,",
+          "Olan kalsın...",
+          "Artık ne yakınız, ne de yakın sesimiz,",
+          "Hadi, kalsın!"
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ön Nakarat (Pre-Chorus)",
+        "lines": [
+          "Ben çıkarım, bu şehir SANA KALSIN!",
+          "Ben çıkarım, bu şehir SANA KALSIN!"
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Nakarat (Chorus Peak)",
+        "lines": [
+          "Toplarım çantamı, yolum bu sabah serin,",
+          "Çekerim kapımı, kalır ardımda yerin,",
+          "Kırarım hattımı, ekranı kapatırım,",
+          "Bi' kahve yaparım, soğursa bırakırım!",
+          "Bi' radyo açarım, şarkı başlarken biter,",
+          "Bi' köpek alırım, sana aynalar yeter!",
+          "Gülüşün aklımda, kokun yakamda tüter,",
+          "Hep ziyan, hep keder, söyle artık, KALSIN!"
+        ]
+      },
+      {
+        "type": "bridge",
+        "label": "Köprü (Bridge)",
+        "lines": [
+          "Artık ne borçluyuz, ne kapımız çalsın,",
+          "Bırak, kalsın...",
+          "Plakları sen sakla, duraklar zaten benim,",
+          "Hadi, kalsın..."
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Final Nakarat (Maximum Energy Peak)",
+        "lines": [
+          "Ben çıkarım, bu şehir SANA KALSIN!",
+          "Toplarım çantamı, yolum bu sabah serin,",
+          "Çekerim kapımı, kalır ardımda yerin,",
+          "Kırarım hattımı, ekranı kapatırım,",
+          "Bi' kahve yaparım, soğursa bırakırım!",
+          "Bi' radyo açarım, şarkı başlarken biter,",
+          "Bi' köpek alırım, sana aynalar yeter!",
+          "Gülüşün aklımda, kokun yakamda tüter,",
+          "Hep ziyan, hep keder, söyle artık, KALSIN!"
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Çıkış (Outro)",
+        "lines": [
+          "Bırak, kalsın...",
+          "Sana kalsın..."
+        ]
+      }
+    ]
+  },
+  {
     "id": "kiyi-kiyi-sussuz-soundtrack",
     "title": "Kıyı Kıyı (Sussuz Soundtrack)",
     "subtitle": "Melodic Dark Drill & Nocturnal Soundtrack · Official Lyric Video",

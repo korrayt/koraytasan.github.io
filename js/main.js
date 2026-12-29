@@ -351,7 +351,7 @@ function initBlogShowcase() {
             readTime: '5 dk okuma',
             date: '24 Eylül 2026',
             excerpt: '20 yıllık yönetmenlik, yazarlık ve kurgu ustalığından akıllı ürün mimarilerine uzanan köprü; core.action, SUSSUZ, Uyku Atlası ve yaşayan sistemlerin felsefi manifestosu.',
-            chips: ['Kurgu Felsefesi', '24 Kare', 'Kurucu Manifesto'],
+            chips: ['Kurgu Felsefesi', '25 Kare', 'Kurucu Manifesto'],
             badge: '✦ MANİFESTO'
         }
     ];
