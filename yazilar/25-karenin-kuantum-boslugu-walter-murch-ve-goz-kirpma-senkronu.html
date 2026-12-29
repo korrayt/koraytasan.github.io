@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İki Kare Arasındaki Karanlık: Kurgu Kesimlerinin Beyindeki Teta Dalgalarıyla Gizli Senkronu | Koray Taşan</title>
+  <meta name="description" content="Bir yapay zekâ kurgu motoru (core.action), kesim noktasını piksel farkından değil de izleyicinin beklenen göz kırpma (dopamin sıfırlama) anından hesaplarsa sine">
+  <meta name="author" content="Koray Taşan">
+  <link rel="canonical" href="https://www.koraytasan.com/yazilar/25-karenin-kuantum-boslugu-walter-murch-ve-goz-kirpma-senkronu.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="İki Kare Arasındaki Karanlık: Kurgu Kesimlerinin Beyindeki Teta Dalgalarıyla Gizli Senkronu">
+  <meta property="og:description" content="Bir yapay zekâ kurgu motoru (core.action), kesim noktasını piksel farkından değil de izleyicinin beklenen göz kırpma (dopamin sıfırlama) anından hesaplarsa sine">
+  <meta property="og:url" content="https://www.koraytasan.com/yazilar/25-karenin-kuantum-boslugu-walter-murch-ve-goz-kirpma-senkronu.html">
+  <meta property="og:image" content="https://www.koraytasan.com/yazilar/assets/25-karenin-kuantum-boslugu-walter-murch-ve-goz-kirpma-senkronu/og-image.jpg">
+  <meta property="og:site_name" content="Koray Taşan">
+  <meta property="og:locale" content="tr_TR">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .article-container { max-width: 820px; margin: 110px auto 80px; padding: 0 24px; }
+    .article-back { display: inline-flex; align-items: center; gap: 8px; color: var(--accent-secondary, #38bdf8); text-decoration: none; font-size: 0.9rem; margin-bottom: 24px; }
+    .article-meta { display: flex; flex-wrap: wrap; gap: 12px; font-size: 0.82rem; color: var(--text-secondary, #94a3b8); margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.08em; }
+    .article-meta .tag-pill { background: rgba(168, 85, 247, 0.15); color: #e9d5ff; padding: 3px 10px; border-radius: 6px; font-weight: 600; }
+    .article-title { font-family: 'Outfit', sans-serif; font-size: clamp(2rem, 4vw, 2.85rem); line-height: 1.18; font-weight: 800; color: #ffffff; margin-bottom: 20px; }
+    .article-lead { font-size: 1.22rem; line-height: 1.65; color: #cbd5e1; font-style: italic; border-left: 3px solid var(--accent-primary, #a855f7); padding-left: 20px; margin: 24px 0 36px; }
+    .hero-banner { width: 100%; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1); margin-bottom: 36px; overflow: hidden; }
+    .hero-banner img { width: 100%; height: auto; display: block; }
+    .toc-box { background: rgba(255, 255, 255, 0.025); border: 1px solid rgba(255,255,255,0.1); border-radius: 14px; padding: 24px 28px; margin-bottom: 40px; }
+    .toc-title { font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: 12px; }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .toc-list a { color: #94a3b8; text-decoration: none; font-size: 0.95rem; }
+    .toc-list a:hover { color: #38bdf8; }
+    .article-body { font-family: 'Newsreader', Georgia, serif; font-size: 1.18rem; line-height: 1.85; color: #e2e8f0; }
+    .article-body p { margin-bottom: 26px; }
+    .article-body h2 { font-family: 'Outfit', sans-serif; font-size: 1.65rem; color: #ffffff; margin: 48px 0 16px; font-weight: 700; }
+    .war-story-box { margin: 34px 0; padding: 24px 26px; background: linear-gradient(135deg, rgba(168, 85, 247, 0.09), rgba(15, 23, 42, 0.8)); border: 1px solid rgba(168, 85, 247, 0.35); border-radius: 16px; font-family: 'Inter', sans-serif; font-size: 0.98rem; line-height: 1.7; }
+    .diagram-box { margin: 36px 0; padding: 18px; border-radius: 14px; background: #06090e; border: 1px solid rgba(255,255,255,0.1); text-align: center; }
+    .diagram-box img { max-width: 100%; height: auto; border-radius: 8px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "İki Kare Arasındaki Karanlık: Kurgu Kesimlerinin Beyindeki Teta Dalgalarıyla Gizli Senkronu",
+  "image": "https://www.koraytasan.com/yazilar/assets/25-karenin-kuantum-boslugu-walter-murch-ve-goz-kirpma-senkronu/og-image.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Koray Taşan",
+    "url": "https://www.koraytasan.com"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Koray Taşan"
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "description": "Bir yapay zekâ kurgu motoru (core.action), kesim noktasını piksel farkından değil de izleyicinin beklenen göz kırpma (dopamin sıfırlama) anından hesaplarsa sine",
+  "mainEntityOfPage": "https://www.koraytasan.com/yazilar/25-karenin-kuantum-boslugu-walter-murch-ve-goz-kirpma-senkronu.html"
+}
+  </script>
+</head>
+<body>
+  <main class="article-container">
+    <a href="./" class="article-back">← Tüm Yazılar &amp; Bilgi Bankası</a>
+    <header>
+      <div class="article-meta">
+        <span class="tag-pill">@321-BLOGGER · SAHA &amp; ARAŞTIRMA</span>
+        <span>•</span>
+        <span>29 Aralık 2026</span>
+        <span>•</span>
+        <span>9 dk okuma</span>
+      </div>
+      <h1 class="article-title">İki Kare Arasındaki Karanlık: Kurgu Kesimlerinin Beyindeki Teta Dalgalarıyla Gizli Senkronu</h1>
+      <p class="article-lead">“Bir yapay zekâ kurgu motoru (core.action), kesim noktasını piksel farkından değil de izleyicinin beklenen göz kırpma (dopamin sıfırlama) anından hesaplarsa sinema dili nasıl değişir?”</p>
+    </header>
+
+    <div class="hero-banner">
+      <img src="./assets/25-karenin-kuantum-boslugu-walter-murch-ve-goz-kirpma-senkronu/og-image.jpg" alt="İki Kare Arasındaki Karanlık: Kurgu Kesimlerinin Beyindeki Teta Dalgalarıyla Gizli Senkronu" loading="lazy">
+    </div>
+
+    <div class="war-story-box">
+      <strong>Akademik Çapa:</strong> Nöro-sinematografi (Hasson et al., fMRI Inter-Subject Correlation), spontan göz kırpma (blinking) dopaminerjik deşarjları ve varsayılan mod ağı (DMN) geçişleri.<br><br>
+      <strong>Saha Notu:</strong> Hollywood kurgu odalarında yıllardır konuşulan ama akademik olarak tam modellenmemiş &#x27;altın makas&#x27; söylentisi: Usta kurgucuların ses kapalıyken bile milisaniyelik kesim noktasını bulmasının sebebi, kendi kalp atış değişkenliği (HRV) ve solunum fazlarını sahnedeki oyuncunun mikro-mimikleriyle senkronize etmeleridir.
+    </div>
+
+    <nav class="toc-box">
+      <div class="toc-title">Bu Rehberde Neler Var?</div>
+      <ul class="toc-list">
+          <li><a href="#sec-1">1. 25 Karenin Kası ve İki Kare Arasındaki Karanlık</a></li>
+          <li><a href="#sec-2">2. Teta Dalgaları, Dopaminerjik Sıfırlama ve Altın Makas</a></li>
+          <li><a href="#sec-3">3. Yapay Zekâ Kurgu Motorları Neden Piksel Farkıyla Yanılır?</a></li>
+      </ul>
+    </nav>
+
+    <article class="article-body">
+      <h2 id="sec-1">1. 25 Karenin Kası ve İki Kare Arasındaki Karanlık</h2>
+      <p>On beş yılı aşkın bir süre boyunca PAL yayın standardında, saniyede 25 karenin (her kare tam 40 milisaniye) disipliniyle kurgu yaptım; yeni yeni yapay zekâ video üretimleriyle birlikte 24 kare (41.6 ms) de çalışma masamıza girmeye başladı. Kare hızı 25 de olsa 24 de olsa, sinemanın asıl büyüsü ekranda gördüğümüz aydınlık karelerde değil, iki kare arasındaki o görünmez karanlık geçiş anında gizlidir. Walter Murch&#x27;ün &#x27;In the Blink of an Eye&#x27; kuramında işaret ettiği gibi, izleyici bir düşünceyi zihninde tamamladığı anda refleks olarak göz kırpar.</p>
+      <h2 id="sec-2">2. Teta Dalgaları, Dopaminerjik Sıfırlama ve Altın Makas</h2>
+      <p>Nöro-sinematografi (Hasson et al., fMRI Inter-Subject Correlation) çalışmaları, iyi kurgulanmış bir sahneyi izleyen farklı insanların beyin aktivite eğrilerinin şaşırtıcı biçimde senkronize olduğunu gösteriyor. Spontan göz kırpma anı yalnızca gözü nemlendiren mekanik bir refleks değil; beynin dikkat ağından varsayılan mod ağına (DMN) kısa bir geçiş yaptığı dopaminerjik bir sıfırlama noktasıdır. Usta kurgucuların sesi kapatıp yalnızca oyuncunun göz hareketine ve kendi solunum ritmine bakarak kesim yerini bulmasının arkasında tam olarak bu biyolojik senkron yatar.</p>
+      <h2 id="sec-3">3. Yapay Zekâ Kurgu Motorları Neden Piksel Farkıyla Yanılır?</h2>
+      <p>Geleneksel otomatik kurgu algoritmaları kesim noktasını iki kare arasındaki RGB histogram farkından veya ses yüksekliği piklerinden hesaplar. Oysa bir sahne, görüntü değiştiği için değil, anlam tamamlandığı için kesilir. core.action STUDIO mimarisinde kesim kararlarını yalnızca piksel farkına değil; konuşma prozodisine, yüz kaslarındaki mikro-gerilim çözülmesine ve bilişsel göz kırpma penceresine bağlamamızın sebebi budur: makineye önce insanın nasıl nefes aldığını öğretmek.</p>
+
+      <div class="diagram-box">
+        <img src="./assets/25-karenin-kuantum-boslugu-walter-murch-ve-goz-kirpma-senkronu/epistemic-diagram.svg" alt="İki Kare Arasındaki Karanlık: Kurgu Kesimlerinin Beyindeki Teta Dalgalarıyla Gizli Senkronu Diyagramı" loading="lazy">
+      </div>
+    </article>
+  </main>
+</body>
+</html>

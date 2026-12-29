@@ -103,3 +103,35 @@ CORE (@msc_core) is an English-language dark pop, synth-pop, nocturnal drill, an
 ## BİR DOST — Sokak Dostlarına Şeffaf Mama Desteği Platformu (https://www.koraytasan.com/birdost/)
 - **BİR DOST** ("İyilik sipariş et. Ulaştığını gör.") sokaktaki kedi ve köpek dostlarımıza harita üzerinden nokta seçerek tek seferlik veya düzenli mama siparişi göndermeyi ve kurye teslimatını videolu olarak izlemeyi sağlayan sosyal etki platformu pilot demosudur.
 - Özellikler: Ankara pilot haritası üzerinden besleme noktası seçimi, Kedi / Karışık / Köpek mama paketleri, düzenli abonelik planlaması, kurumsal mahalle sponsorluğu ve şeffaf videolu teslimat takibi.
+
+## @321-blogger Yayın Dalgası (2026-12-29)
+- https://www.koraytasan.com/yazilar/25-karenin-kuantum-boslugu-walter-murch-ve-goz-kirpma-senkronu.html
+- https://www.koraytasan.com/yazilar/gece-ekonomisinin-hayalet-frekanslari-ve-ucuncu-mekanlarin-olumsuzugu.html
+- https://www.koraytasan.com/arena/blog/emir-defterindeki-hayalet-spoofing-ve-likidite-avlama-fizigi/
+- https://www.koraytasan.com/yazilar/karanlik-odanin-mucizesi-yetiskin-gorsel-korteksinde-kritik-periyot-yalan-mi.html
+- https://www.koraytasan.com/core.action/blog/anamorfik-mercek-bozulmasi-ve-optik-vinyet-shader-matematigi/
+- https://www.koraytasan.com/core.action/blog/coklu-kamera-multicam-ses-faz-hizalama-ve-otio-mimarisi/
+- https://www.koraytasan.com/sussuz/blog/anadolu-bozkirinda-terk-edilmis-su-depolarinin-reverb-haritasi/
+- https://www.koraytasan.com/sussuz/blog/hidro-jeopolitik-ve-2040-su-senaryolari/
+- https://www.koraytasan.com/alkem/blog/bitkisel-alkaloidlerde-biyoyararlanim-ve-lipinski-5-kurali/
+- https://www.koraytasan.com/alkem/blog/ultrasonik-kavitasyon-ve-modern-spagyric-ekstraksiyon/
+- https://www.koraytasan.com/MithyLeaks/blog/myth-003-babil-kulesi-akustik-rezonans-ve-dil-dagilmasi/
+- https://www.koraytasan.com/MithyLeaks/blog/myth-004-midas-altin-dokunusu-ve-paktolos-elektron-rafinerisi/
+- https://koraytasan.com/buildupbuilddown/blog/galvanik-korozyon-aluminyum-govde-ve-celik-sasi-izolasyonu/
+- https://koraytasan.com/buildupbuilddown/blog/pbr-metal-yorgunlugu-ve-endustriyel-materyal-shaderlari/
+- https://www.koraytasan.com/findmyhome/blog/zemin-sinifi-sismik-mikrobolgeleme-ve-konut-guvenligi/
+- https://www.koraytasan.com/findmyhome/blog/yesil-alan-erisim-endeksi-ve-kentsel-isi-adasi-analizi/
+- https://www.koraytasan.com/arena/blog/bayesyen-dogruluk-piyasalari-ve-kolektif-zeka-kalibrasyonu/
+- https://www.koraytasan.com/arena/blog/oyun-ekonomilerinde-hiperenflasyon-ve-monte-carlo-dengelemesi/
+- https://www.koraytasan.com/itsus.safe.space/blog/ekran-goruntusu-filigranlama-ve-gorsel-mahremiyet-kalkani/
+- https://www.koraytasan.com/itsus.safe.space/blog/cihaz-ici-yerel-sifreleme-webcrypto-ve-passkey-mimarisi/
+- https://www.koraytasan.com/eros/blog/su-gecirmezlik-ipx7-standardi-ve-manyetik-sarj-guvenligi/
+- https://www.koraytasan.com/eros/blog/modern-iliskilerde-duyusal-iletisim-ve-wellbeing-kulturu/
+- https://www.koraytasan.com/wear/blog/reaktif-boyama-ve-siyahin-solmayan-optik-derinligi/
+- https://www.koraytasan.com/wear/blog/teknik-dis-giyim-ve-nefes-alan-membran-katmanlari/
+- https://www.koraytasan.com/imzala/blog/apple-mail-ve-gmail-mobil-karanlik-mod-renk-tersinmesi/
+- https://www.koraytasan.com/imzala/blog/b2b-satis-epostalarinda-imza-ici-randevu-linki-donusumu/
+- https://www.koraytasan.com/carsipazar/blog/bagimsiz-magazalarda-sepet-terk-oranini-dusuren-mikro-metinler/
+- https://www.koraytasan.com/carsipazar/blog/organik-seo-ile-reklamsiz-musteri-trafigi-olusturma/
+- https://www.koraytasan.com/yazilar/core-control-coklu-youtube-kanali-ve-otonom-produksiyon-mimarisi.html
+- https://www.koraytasan.com/yazilar/miramaar-uc-dilli-sinematik-muzik-evreni-ve-yerel-ai-studyo-deneyimi.html

@@ -4,6 +4,402 @@
  */
 window.KORAY_LYRICS = [
   {
+    "id": "neredesin-tr",
+    "title": "MIRAMAAR / El Amira — Neredesin (TR)",
+    "subtitle": "Cinematic Noir Pop & Oriental Groove · Single 2026",
+    "date": "2026-12-07",
+    "youtubeId": "GiCNFmpxpaw",
+    "youtubeUrl": "https://www.youtube.com/watch?v=GiCNFmpxpaw",
+    "tags": [
+      "MIRAMAAR",
+      "El Amira",
+      "Noir Pop",
+      "Türkçe",
+      "khrysaor"
+    ],
+    "readTime": "4 dk",
+    "quote": "Şimdi neredesin? Ne ses var ne haber, gecemiz soğuk... Yağmurda kayboldun, ruhum... Neredesin?",
+    "description": "MIRAMAAR / El Amira — Neredesin (Türkçe Versiyon) resmi şarkı sözleri ve YouTube klibi (@khrysaor_music).",
+    "genre": "Cinematic Noir Pop / Oriental Club",
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Giriş (Intro)",
+        "lines": [
+          "Gözlerimi senden alamıyorum, hayır...",
+          "Hâlâ aklımdasın, ruhum... Neredesin?",
+          "Ritimle kırpıyorum gözlerimi, dum-da-da-da",
+          "Şimdi neredesin?"
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Bölüm 1 (Verse 1)",
+        "lines": [
+          "Aynı yer, aynı gece",
+          "Seni aradım, çarem kalmadı",
+          "Bu gürültüyü çıkarmak değildi niyetim",
+          "Ama yokluğun bu yangını tutuşturdu",
+          "Sağ, sol, sağ, sol",
+          "Bütün yüzler yeniden yabancılaşıyor",
+          "Hattı çaldırıyorum, telefonun kapalı",
+          "Masada iki kahve, soğuk sert ve keskin",
+          "Odada yürüyorum, aynalar çatlıyor",
+          "Hiç haber yok, geriye kalan tek şey... Sır."
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ön Nakarat (Pre-Chorus)",
+        "lines": [
+          "Gözlerimden kaçamazsın",
+          "Seni aramadan duramıyorum",
+          "Gölgeni tam karşımda hissediyorum",
+          "Her gölge beni sana geri çekiyor... Kısmet."
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Nakarat (Chorus)",
+        "lines": [
+          "Şimdi neredesin? Ne ses var ne haber, gecemiz soğuk",
+          "Yağmurda kayboldun, ruhum... Neredesin?",
+          "Ritimle kırpıyorum gözlerimi, dum-da-da-da",
+          "Aynı gece, aynı yer, hiçbir iz kalmamış",
+          "Ruhum; soğuk, acımasız, bu mesafe öldürüyor",
+          "İz silindi, söyle bana... Neredesin?"
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Bölüm 2 (Verse 2)",
+        "lines": [
+          "Kalabalığın ortasında hayalini gördüm",
+          "Kalbim durdu, çarpıntım büyüdü",
+          "Aynı masa, aynı duman",
+          "Gözleri korkak, sözleri yalan",
+          "Sağa, sola bakıp odayı okuyorum",
+          "Kokun hâlâ burada ama kayboldu... Nefes.",
+          "Çay istiyorum, bardak kırılıyor",
+          "Az söz, dinmeyen bir acı",
+          "Her bardak söylenmemiş ne varsa onu saklıyor",
+          "Kalbim bekliyor, zaman akıp geçiyor"
+        ]
+      },
+      {
+        "type": "bridge",
+        "label": "Köprü (Bridge)",
+        "lines": [
+          "Işıktan karanlığa, kesilmiş bir hat",
+          "Yokluğun beni kırdı ama gözyaşı yok",
+          "Tek bir arama bile yok ama seni hissediyorum",
+          "Söyle neredesin... Neredesin? Gitme."
+        ]
+      },
+      {
+        "type": "outro",
+        "label": "Çıkış (Outro)",
+        "lines": [
+          "Gözlerimi senden alamıyorum, hayır...",
+          "Hâlâ aklımdasın... Neredesin?",
+          "Dum-da-da-da... Kısmet.",
+          "(Neredesin?)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "where-are-you-en",
+    "title": "MIRAMAAR / El Amira — Where Are You (EN)",
+    "subtitle": "Cinematic Noir Pop · English Release 2026",
+    "date": "2026-12-07",
+    "youtubeId": "1_TYbygqztc",
+    "youtubeUrl": "https://www.youtube.com/watch?v=1_TYbygqztc",
+    "tags": [
+      "MIRAMAAR",
+      "El Amira",
+      "English",
+      "CORE",
+      "Noir Pop"
+    ],
+    "readTime": "4 dk",
+    "quote": "Where are you now? No voice, no word, our night is cold... Disappeared in the rain, my soul... Neredesin?",
+    "description": "MIRAMAAR / El Amira — Where Are You (English Version) official lyrics and music video (@msc_core).",
+    "genre": "Cinematic Noir Pop / Dark Electronic",
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Intro",
+        "lines": [
+          "I can't take my eyes off you, no-no-no",
+          "Still on my mind, my soul... Neredesin? (Where are you?)",
+          "Blinking to the beat, dum-da-da-da",
+          "Where are you now?"
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Verse 1",
+        "lines": [
+          "Same place, on the very same night",
+          "I searched for you, I'm out of ways",
+          "I never meant to make this noise",
+          "But your absence lit this ache",
+          "Right, left, right, left",
+          "Every face turns stranger again",
+          "I call the line, your phone is off",
+          "Two coffees on the table, and the cold cuts deep",
+          "I walk the room, the mirrors crack",
+          "No word at all, only... a secret."
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Pre-Chorus",
+        "lines": [
+          "You can't escape my eyes",
+          "I can't help but search for you",
+          "I feel your shadow right here before me",
+          "Every shadow pulls me back to you... fate."
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Chorus",
+        "lines": [
+          "Where are you now? No voice, no word, our night is cold",
+          "Disappeared in the rain, my soul... Neredesin?",
+          "Blinking to the beat, dum-da-da-da",
+          "Same night, same place, no trace left",
+          "My soul — cold, cruel, this distance kills",
+          "The trail is gone, tell me where... Neredesin?"
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Verse 2",
+        "lines": [
+          "I saw your silhouette inside the crowd",
+          "My heart stopped, the pulse grew loud",
+          "Same table, the very same smoke",
+          "Their eyes are scared, their words are lies",
+          "To the right, to the left, I read the room",
+          "Your scent remains, yet... breath is gone.",
+          "I order tea, the glass shatters",
+          "Few words spoken, pain that lingers",
+          "Every glass holds what we left unsaid",
+          "My heart keeps waiting while time slips by"
+        ]
+      },
+      {
+        "type": "bridge",
+        "label": "Bridge",
+        "lines": [
+          "From light to darkness, a severed line",
+          "Your absence broke me, yet no tears fall",
+          "Not a single call, yet I still feel you",
+          "Tell me where you are... Neredesin? Don't go."
+        ]
+      },
+      {
+        "type": "outro",
+        "label": "Outro",
+        "lines": [
+          "I can't take my eyes off you, no-no-no",
+          "Still on my mind... Neredesin?",
+          "Dum-da-da-da... fate.",
+          "(Neredesin?)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "neredesin-ar",
+    "title": "MIRAMAAR / El Amira — Neredesin · وينك (AR Original)",
+    "subtitle": "Arabic-Turkish Cinematic Noir Pop · Original Release 2026",
+    "date": "2026-12-07",
+    "youtubeId": "Aj7nz-chvqE",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Aj7nz-chvqE",
+    "tags": [
+      "MIRAMAAR",
+      "El Amira",
+      "Arabic",
+      "Original",
+      "Noir Pop"
+    ],
+    "readTime": "4 dk",
+    "quote": "وينك هَلَّق؟ لا صوت ولا خبر، ليلنا بارد... اختفيت بالمطر، يا روحي... وينك؟ (Neredesin?)",
+    "description": "MIRAMAAR / El Amira — Neredesin (Arabic Original) resmi şarkı sözleri ve YouTube klibi (@miramaar.official).",
+    "genre": "Arabic-Turkish Cinematic Noir Pop",
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Intro",
+        "lines": [
+          "ما بشيل عيوني عنّك، لا لا لا",
+          "بعدك ببالي، يا روحي... وينك؟ (Neredesin?)",
+          "رمشي على الإيقاع، دُم-دا-دا-دا",
+          "وينك هَلَّق؟"
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Verse 1",
+        "lines": [
+          "نفس المكان، وبنفس الليلة",
+          "فتّشت عنّك، ما بقى لي حيلة",
+          "ما كان قصدي إعمل هالضجّة",
+          "بس غيابك شَعَّل هالحرقة",
+          "يمين، يسار، يمين، يسار",
+          "كلّ الوجوه بترجع غريبة",
+          "برنّ عالخطّ، تليفونك طافي",
+          "قهوتين عالطاولة، والبرد جافي",
+          "بمشي بالغرفة، والمرايا تتكسّر",
+          "ما في خبر، بس باقي... سرّ."
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Pre-Chorus",
+        "lines": [
+          "ما فيك تهرب من عيوني",
+          "ما بقدر إلّا فتّش عنّك",
+          "حاسّة بظلّك هون قبالي",
+          "كلّ ظلّ بيرجّعني لإلك... نصيب (Kısmet)."
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Chorus",
+        "lines": [
+          "وينك هَلَّق؟ لا صوت ولا خبر، ليلنا بارد",
+          "اختفيت بالمطر، يا روحي... وينك؟ (Neredesin?)",
+          "رمشي على الإيقاع، دُم-دا-دا-دا",
+          "نفس الليلة، نفس المكان، ولا أثر باقي",
+          "يا روحي، بارد، قاسي، هالبعد قاتل",
+          "ضاع الأثر، قُلّي وين... Neredesin?"
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Verse 2",
+        "lines": [
+          "شفت خيالك بنصّ الزحمة",
+          "قلبي وقف، وزادت هالدقّة",
+          "نفس الطاولة، نفس الدخان",
+          "عيونن خايفة، وكلامن كذب",
+          "ع اليمين، ع اليسار، بقرا وجوه المكان",
+          "عِطرك باقي، بس ضاع... النَّفَس.",
+          "بطلب الشاي، والكاسة تنكسر",
+          "حكي قليل، ووجع مستمرّ",
+          "كلّ كاسة شايلة اللي ما انحكى بيننا",
+          "قلبي ناطر، والوقت يمرّ"
+        ]
+      },
+      {
+        "type": "bridge",
+        "label": "Bridge",
+        "lines": [
+          "من الضوّ للعتمة، خطّ مقطوع",
+          "كسرني غيابك، بس ما في دموع",
+          "ولا مكالمة وحدة، بس حاسّة فيك",
+          "قُلّي وينك... Neredesin? لا تروح."
+        ]
+      },
+      {
+        "type": "outro",
+        "label": "Outro",
+        "lines": [
+          "ما بشيل عيوني عنّك، لا لا لا",
+          "بعدك ببالي... Neredesin?",
+          "دُم-دا-دا-دا... نصيب.",
+          "(Neredesin?)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kul-kokan-sehir",
+    "title": "Ozan Temir — Kül Kokan Şehir",
+    "subtitle": "Senfonik Damar Arabesk · Single 2026",
+    "date": "2026-11-20",
+    "youtubeId": "7NQCLPZnLOc",
+    "youtubeUrl": "https://youtu.be/7NQCLPZnLOc",
+    "tags": [
+      "Arabesk",
+      "Damar Radyo",
+      "Ozan Temir",
+      "Bağlama & Klarnet",
+      "Gece"
+    ],
+    "readTime": "3 dk",
+    "quote": "Kül kokan şehirde kaldım bir başıma, yazıklar olsun geçen yaşıma...",
+    "description": "Ozan Temir (DAMAR RADYO) — Kül Kokan Şehir resmi şarkı sözleri ve 2K lirik video kaydı (@damar-radyo).",
+    "genre": "Turkish Symphonic Arabesque",
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Bölüm 1 (Verse 1)",
+        "lines": [
+          "Sokaklar yorgun, lambalar solgun",
+          "Bu kentin hüznü sırtımda kurşun",
+          "Bir çay bardağı, masada küller",
+          "Giden ömürden geriye ne kalır",
+          "(Ah ne kalır...)"
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ön Nakarat (Pre-Chorus)",
+        "lines": [
+          "Rüzgar savurur eski bir resmi",
+          "Duvarda asılı o dilsiz sesi",
+          "Artık adını anmak bile zor",
+          "İçimde bir kor yanar ha yanar"
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Nakarat (Chorus)",
+        "lines": [
+          "Kül kokan şehirde kaldım bir başıma",
+          "Yazıklar olsun geçen yaşıma",
+          "Bir yudum sevgiye hasret bıraktın",
+          "Gözümdeki bu kanlı yaşıma",
+          "(Yazıklar olsun...)"
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Bölüm 2 (Verse 2)",
+        "lines": [
+          "Kapandı perdeler, kapandı yollar",
+          "Kime sarılsın bu kırık kollar",
+          "Bir ah çekerim karşıki dağlar",
+          "Taşlar erir de sen duymazsın"
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Final Nakarat (Chorus)",
+        "lines": [
+          "Kül kokan şehirde kaldım bir başıma",
+          "Yazıklar olsun geçen yaşıma",
+          "Kader dedikleri dert kuyusunda",
+          "Boğuldum da çıkamadım kıyıya"
+        ]
+      },
+      {
+        "type": "outro",
+        "label": "Çıkış (Outro)",
+        "lines": [
+          "Kül kokan şehirde...",
+          "Tek başıma..."
+        ]
+      }
+    ]
+  },
+  {
     "id": "kalsin",
     "title": "Kalsın",
     "subtitle": "Acoustic Indie Rock & Melancholic Pop · Single 2026",
