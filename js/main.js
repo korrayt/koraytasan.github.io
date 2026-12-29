@@ -266,7 +266,7 @@ function initBlogShowcase() {
             thumb: '/yazilar/assets/dijital-icerik-uretimi/og-image.jpg',
             readTime: '14 dk okuma',
             date: '25 Ekim 2026',
-            excerpt: 'Tüvit ceket Moiré krizinden YUV renk uzayı cerrahisine, 31.74 GB\'lık 4K YouTube master darboğazlarından 131 otonom denetçiye uzanan gerçek saha kılavuzu.',
+            excerpt: 'Tüvit ceket Moiré krizinden YUV renk uzayı cerrahisine, 31.74 GB\'lık 4K YouTube master darboğazlarından 131 hibrit denetçiye uzanan gerçek saha kılavuzu.',
             chips: ['1000+ Video', 'Moiré Cerrahisi', 'YouTube dR/dt', '4K FFmpeg'],
             badge: '✦ REHBER #01'
         },
@@ -362,7 +362,7 @@ function initBlogShowcase() {
         "🎬 Saha Notu #02: AI videoda Wardrobe Drift krizini çözmek için yüz ve giysi token'larını OpenRigLogic ile kilitleyin.",
         "🏛️ Saha Notu #03: Plastik AI kusursuzluğunun ilacı, dijital dokuya organik kusur, craquelure ve tarihsel patina katmaktır.",
         "🎵 Saha Notu #04: Spotify -14 LUFS ve -1 dBFS True Peak mastering, yüksek dinamik aralığı korumanın anahtarıdır.",
-        "⚡ Saha Notu #05: Rutini kodla, gerisi sihir... $0.00 SLA ile çalışan otonom ajan matrisi her türlü karmaşıklığı yener.",
+        "⚡ Saha Notu #05: Rutini kodla, gerisi sihir... $0.00 SLA ile çalışan hibrit (insan-yönetimli AI) ajan matrisi her türlü karmaşıklığı yener.",
         "🏎️ Saha Notu #06: Web tarayıcısında 9.400 CAD parçasını 60 FPS akıtmak, draw call'ları GPU InstancedMesh ile birleştirmekten geçer.",
         "✍️ Saha Notu #00: Kurgu kesmek değil; iki düşünce arasındaki görünmez elektrik arkını doğru zamanda ateşlemektir."
     ];
