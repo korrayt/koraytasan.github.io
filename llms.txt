@@ -104,7 +104,7 @@ CORE (@msc_core) is an English-language dark pop, synth-pop, nocturnal drill, an
 - **BİR DOST** ("İyilik sipariş et. Ulaştığını gör.") sokaktaki kedi ve köpek dostlarımıza harita üzerinden nokta seçerek tek seferlik veya düzenli mama siparişi göndermeyi ve kurye teslimatını videolu olarak izlemeyi sağlayan sosyal etki platformu pilot demosudur.
 - Özellikler: Ankara pilot haritası üzerinden besleme noktası seçimi, Kedi / Karışık / Köpek mama paketleri, düzenli abonelik planlaması, kurumsal mahalle sponsorluğu ve şeffaf videolu teslimat takibi.
 
-## @321-blogger Yayın Dalgası (2026-12-29)
+## @core-writer Yayın Dalgası (2026-12-29)
 - https://www.koraytasan.com/yazilar/25-karenin-kuantum-boslugu-walter-murch-ve-goz-kirpma-senkronu.html
 - https://www.koraytasan.com/yazilar/gece-ekonomisinin-hayalet-frekanslari-ve-ucuncu-mekanlarin-olumsuzugu.html
 - https://www.koraytasan.com/arena/blog/emir-defterindeki-hayalet-spoofing-ve-likidite-avlama-fizigi/
